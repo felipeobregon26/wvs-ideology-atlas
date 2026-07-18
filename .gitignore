@@ -1,7 +1,8 @@
-.Rproj.user
+data/raw/
+outputs/*.rds
+.Rproj.user/
 .Rhistory
 .RData
-.Ruserdata
-.httr-oauth
-.DS_Store
-.quarto
+/.quarto/
+dashboard_files/
+dashboard.html
