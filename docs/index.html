@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Atlas de psicología política</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="dashboard_files/libs/clipboard/clipboard.min.js"></script>
+<script src="dashboard_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="dashboard_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="dashboard_files/libs/quarto-html/popper.min.js"></script>
+<script src="dashboard_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="dashboard_files/libs/quarto-html/anchor.min.js"></script>
+<link href="dashboard_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="dashboard_files/libs/quarto-html/quarto-syntax-highlighting-4338fd1143e0721465a23fd1f5acbae4.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="dashboard_files/libs/quarto-html/quarto-syntax-highlighting-dark-06c04862d8ca3d1b4d69b774913820ec.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="dashboard_files/libs/quarto-html/quarto-syntax-highlighting-4338fd1143e0721465a23fd1f5acbae4.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="dashboard_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="dashboard_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="dashboard_files/libs/bootstrap/bootstrap-3099d2d51aeedda5b7baee01d4ab5c09.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="dark">
+<link href="dashboard_files/libs/bootstrap/bootstrap-dark-3099d2d51aeedda5b7baee01d4ab5c09.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="dashboard_files/libs/bootstrap/bootstrap-3099d2d51aeedda5b7baee01d4ab5c09.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="dark">
+<script src="dashboard_files/libs/quarto-dashboard/quarto-dashboard.js"></script>
+<script src="dashboard_files/libs/quarto-dashboard/stickythead.js"></script>
+
+
+
+<script src="dashboard_files/libs/quarto-dashboard/web-components.js" type="module"></script>
+<script src="dashboard_files/libs/quarto-dashboard/components.js"></script>
+
+<link href="dashboard_files/libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet">
+
+<script src="dashboard_files/libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+
+<script src="dashboard_files/libs/plotly-binding-4.12.0/plotly.js"></script>
+
+<script src="dashboard_files/libs/typedarray-0.1/typedarray.min.js"></script>
+
+<script src="dashboard_files/libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+
+<link href="dashboard_files/libs/crosstalk-1.2.2/css/crosstalk.min.css" rel="stylesheet">
+
+<script src="dashboard_files/libs/crosstalk-1.2.2/js/crosstalk.min.js"></script>
+
+<link href="dashboard_files/libs/plotly-htmlwidgets-css-2.25.2/plotly-htmlwidgets.css" rel="stylesheet">
+
+<script src="dashboard_files/libs/plotly-main-2.25.2/plotly-latest.min.js"></script>
+
+<link href="dashboard_files/libs/datatables-css-0.0.0/datatables-crosstalk.css" rel="stylesheet">
+
+<script src="dashboard_files/libs/datatables-binding-0.34.0/datatables.js"></script>
+
+<link href="dashboard_files/libs/dt-core-1.13.6/css/jquery.dataTables.min.css" rel="stylesheet">
+
+<link href="dashboard_files/libs/dt-core-1.13.6/css/jquery.dataTables.extra.css" rel="stylesheet">
+
+<script src="dashboard_files/libs/dt-core-1.13.6/js/jquery.dataTables.min.js"></script>
+
+
+
+</head>
+
+<body class="quarto-dashboard dashboard-fill fullcontent quarto-light">
+
+<header id="quarto-dashboard-header">
+<nav class="navbar navbar-expand-md slim" data-bs-theme="dark">
+  <div class="navbar-container container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#dashboard-collapse" aria-controls="dashboard-collapse" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>    
+
+
+    <div class="navbar-brand-container">
+
+
+      <div class="navbar-title">
+        <div class="navbar-title-text"><a href="#">Atlas de psicología política</a></div>
+        <div class="navbar-subtitle">World Values Survey · constructos ideológicos comparados a escala global</div>
+        
+      </div>
+    </div>
+<div id="dashboard-collapse" class="navbar-collapse collapse"><ul class="navbar-nav navbar-nav-scroll me-auto" role="tablist"><li class="nav-item" role="presentation"><a id="tab-panorama" class="nav-link active" data-bs-toggle="tab" role="tab" data-bs-target="#panorama" data-scrolling="false" href="#panorama" aria-controls="panorama" aria-selected="true"><span class="nav-link-text">Panorama</span></a></li><li class="nav-item" role="presentation"><a id="tab-correlaciones" class="nav-link" data-bs-toggle="tab" role="tab" data-bs-target="#correlaciones" data-scrolling="false" href="#correlaciones" aria-controls="correlaciones" aria-selected="false"><span class="nav-link-text">Correlaciones</span></a></li><li class="nav-item" role="presentation"><a id="tab-matriz-de-países" class="nav-link" data-bs-toggle="tab" role="tab" data-bs-target="#matriz-de-países" data-scrolling="false" href="#matriz-de-países" aria-controls="matriz-de-países" aria-selected="false"><span class="nav-link-text">Matriz de países</span></a></li><li class="nav-item" role="presentation"><a id="tab-datos-y-método" class="nav-link" data-bs-toggle="tab" role="tab" data-bs-target="#datos-y-método" data-scrolling="false" href="#datos-y-método" aria-controls="datos-y-método" aria-selected="false"><span class="nav-link-text">Datos y método</span></a></li></ul><div class="quarto-dashboard-links"><a class="quarto-dashboard-link" href="https://github.com/felipeobregon26"><i class="bi bi-github"></i></a></div></div></div>
+</nav>
+</header>
+<div class="page-layout-custom quarto-dashboard-content bslib-gap-spacing html-fill-container bslib-page-fill quarto-dashboard-pages">  
+
+<div class="bslib-grid-item html-fill-item tab-content bslib-grid" data-layout="fill" style="display: grid; grid-template-rows: minmax(3em, 1fr); grid-auto-columns: minmax(0, 1fr);">
+<div id="panorama" class="dashboard-page tab-pane show active html-fill-item html-fill-container" data-orientation="rows" aria-labelledby="tab-panorama">
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, 18fr) minmax(3em, 82fr); grid-auto-columns: minmax(0, 1fr);">
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr) minmax(3em, 1fr) minmax(3em, 1fr) minmax(3em, 1fr);
+grid-auto-rows: minmax(0, 1fr);">
+<div class="card valuebox cell html-fill-item html-fill-container bslib-card bslib-value-box showcase-left-center" data-bslib-card-init="" data-require-bs-caller="card()" style=" background: #12161D;">
+<div class="card-body html-fill-item html-fill-container">
+<div data-icon="globe2" class="html-fill-item html-fill-container value-box-grid">
+<div class="value-box-showcase html-fill-item html-fill-container">
+
+<i class="bi bi-globe2"></i></div>
+<div class="value-box-area">
+<p class="value-box-title">
+Países en la muestra
+</p>
+<p class="value-box-value">
+66
+</p>
+</div>
+</div>
+</div>
+<script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div><div class="card valuebox cell html-fill-item html-fill-container bslib-card bslib-value-box showcase-left-center" data-bslib-card-init="" data-require-bs-caller="card()" style=" background: #12161D;">
+<div class="card-body html-fill-item html-fill-container">
+<div data-icon="diagram-3" class="html-fill-item html-fill-container value-box-grid">
+<div class="value-box-showcase html-fill-item html-fill-container">
+
+<i class="bi bi-diagram-3"></i></div>
+<div class="value-box-area">
+<p class="value-box-title">
+Constructos medidos
+</p>
+<p class="value-box-value">
+5
+</p>
+</div>
+</div>
+</div>
+<script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div><div class="card valuebox cell html-fill-item html-fill-container bslib-card bslib-value-box showcase-left-center" data-bslib-card-init="" data-require-bs-caller="card()" style=" background: #12161D;">
+<div class="card-body html-fill-item html-fill-container">
+<div data-icon="clock-history" class="html-fill-item html-fill-container value-box-grid">
+<div class="value-box-showcase html-fill-item html-fill-container">
+
+<i class="bi bi-clock-history"></i></div>
+<div class="value-box-area">
+<p class="value-box-title">
+Olas integradas
+</p>
+<p class="value-box-value">
+1
+</p>
+</div>
+</div>
+</div>
+<script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div><div class="card valuebox cell html-fill-item html-fill-container bslib-card bslib-value-box showcase-left-center" data-bslib-card-init="" data-require-bs-caller="card()" style=" background: #12161D;">
+<div class="card-body html-fill-item html-fill-container">
+<div data-icon="rulers" class="html-fill-item html-fill-container value-box-grid">
+<div class="value-box-showcase html-fill-item html-fill-container">
+
+<i class="bi bi-rulers"></i></div>
+<div class="value-box-area">
+<p class="value-box-title">
+Índice común
+</p>
+<p class="value-box-value">
+0–100
+</p>
+</div>
+</div>
+</div>
+<script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
+</div>
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 65fr) minmax(3em, 35fr);
+grid-auto-rows: minmax(0, 1fr);">
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, 1fr); grid-auto-columns: minmax(0, 1fr);">
+<div class="card cell html-fill-item html-fill-container bslib-card" data-title="Mapa mundial por constructo (ola más reciente)" data-bslib-card-init="" data-require-bs-caller="card()" data-full-screen="false">
+<div class="card-header"><div class="card-title"><span style="display: inline">
+Mapa mundial por constructo (ola más reciente)
+</span></div></div>
+<div class="card-body html-fill-item html-fill-container">
+<div class="cell-output-display html-fill-item html-fill-container">
+<div class="plotly html-widget html-fill-item html-fill-container" id="htmlwidget-104b346608a263250e60" style="width:100%;height:406px;"></div>
+<script type="application/json" data-for="htmlwidget-104b346608a263250e60">{"x":{"visdat":{"73942be56ffb":["function () ","plotlyVisDat"]},"cur_data":"73942be56ffb","attrs":{"73942be56ffb":{"z":[57.150564409030544,66.246157425756138,69.611172027224384,50.918888910552035,64.322916666666671,76.028007123198961,70.805401964535662,50.788949281290677,64.791065931819929,44.319219866090137,73.190789473684205,63.417127778488933,60.429212749954317,46.062841530054641,78.7951388888889,79.899916597164307,66.812330623306238,48.431142013489449,53.838316772446198,60.126351153958517,45.768347939150239,56.474790373689906,51.781240271881011,58.839226150767175,79.2986111111111,73.313244666112496,28.196600147819659,57.412486938349005,70.188256977356502,62.348418787128779,32.730923694779115,56.590277777777771,75.787346711259758,41.841805148256761,62.885416666666664,75.292749438562723,70.132041967723609,54.71875,49.779310313723904,54.617288651942118,76.95671446646837,79.21875,52.85450560424389,53.576892109500811,48.659728792179124,67.45405179615706,72.199492129571581,64.621542760573561,68.504140786749488,55.405783380974562,59.725074244699094,52.173393728714174,58.5269441755405,61.992690337327566,46.757518768310419,60.65625,60.270589872008905,61.620729256388174,37.162615455027144,61.530990957032813,62.158146589132649,52.258844582975954,54.346666666666664,75.966386554621849,69.677083333333329,77.078189300411523],"locations":["AND","ARG","ARM","AUS","BGD","BOL","BRA","CAN","CHL","CHN","COL","CYP","CZE","DEU","ECU","EGY","ETH","GBR","GRC","GTM","HKG","IDN","IND","IRN","IRQ","JOR","JPN","KAZ","KEN","KGZ","KOR","LBN","LBY","MAC","MAR","MDV","MEX","MMR","MNG","MYS","NGA","NIC","NIR","NLD","NZL","PAK","PER","PHL","PRI","ROU","RUS","SGP","SRB","SVK","THA","TJK","TUN","TUR","TWN","UKR","URY","USA","UZB","VEN","VNM","ZWE"],"colorscale":[["0","#1B3A44"],["1","#4FD8E0"]],"zmin":20,"zmax":80,"marker":{"line":{"color":"#0B0E13","width":0.59999999999999998}},"colorbar":{"title":"","tickfont":{"color":"#9AA4B2"}},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"choropleth"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"geo":{"projection":{"type":"natural earth"},"bgcolor":"#0B0E13","showframe":false,"showcountries":true,"countrycolor":"#232A33","landcolor":"#141922","showland":true,"coastlinecolor":"#232A33"},"updatemenus":[{"buttons":[{"method":"restyle","args":[{"z":[[57.150564409030544,66.246157425756138,69.611172027224384,50.918888910552035,64.322916666666671,76.028007123198961,70.805401964535662,50.788949281290677,64.791065931819929,44.319219866090137,73.190789473684205,63.417127778488933,60.429212749954317,46.062841530054641,78.7951388888889,79.899916597164307,66.812330623306238,48.431142013489449,53.838316772446198,60.126351153958517,45.768347939150239,56.474790373689906,51.781240271881011,58.839226150767175,79.2986111111111,73.313244666112496,28.196600147819659,57.412486938349005,70.188256977356502,62.348418787128779,32.730923694779115,56.590277777777771,75.787346711259758,41.841805148256761,62.885416666666664,75.292749438562723,70.132041967723609,54.71875,49.779310313723904,54.617288651942118,76.95671446646837,79.21875,52.85450560424389,53.576892109500811,48.659728792179124,67.45405179615706,72.199492129571581,64.621542760573561,68.504140786749488,55.405783380974562,59.725074244699094,52.173393728714174,58.5269441755405,61.992690337327566,46.757518768310419,60.65625,60.270589872008905,61.620729256388174,37.162615455027144,61.530990957032813,62.158146589132649,52.258844582975954,54.346666666666664,75.966386554621849,69.677083333333329,77.078189300411523]],"locations":[["AND","ARG","ARM","AUS","BGD","BOL","BRA","CAN","CHL","CHN","COL","CYP","CZE","DEU","ECU","EGY","ETH","GBR","GRC","GTM","HKG","IDN","IND","IRN","IRQ","JOR","JPN","KAZ","KEN","KGZ","KOR","LBN","LBY","MAC","MAR","MDV","MEX","MMR","MNG","MYS","NGA","NIC","NIR","NLD","NZL","PAK","PER","PHL","PRI","ROU","RUS","SGP","SRB","SVK","THA","TJK","TUN","TUR","TWN","UKR","URY","USA","UZB","VEN","VNM","ZWE"]]}],"label":"Autoritarismo"},{"method":"restyle","args":[{"z":[[42.491146525011068,52.444100265987309,80.178541367173139,45.727833949810773,29.013888888888886,59.7922445205852,51.20261866949604,38.195616079635407,38.873195046317846,48.680471198060623,58.432017543859651,43.554794902999276,44.14124506790818,40.482456140350877,61.310850984764031,52.426778242677827,52.364742193173569,41.377056563157751,30.574901045879209,67.593345990416779,48.669467659232893,60.467228781794681,66.972553688307755,57.751075508084853,53.81944444444445,66.315692250854354,41.610062893081761,68.866930171278,56.730007917656373,77.106674715644559,60.749665327978576,47.273148148148152,58.394024276377216,48.631476050830891,57.361111111111107,43.262752646775745,57.426698980048421,62.092592592592588,64.407935838635993,61.41575696031142,63.330375250066126,61.189814814814817,42.684755665877631,42.205060067541389,38.138862102217935,60.039722501958153,57.191038341017148,60.528722901918464,60.690984578884937,72.422359016599543,59.308671812268528,52.410890022697721,55.920479302832248,42.617248570560761,64.538447652002816,73.6111111111111,46.477639465191331,49.77638015373865,65.611439077143331,58.195026576722249,53.143997657841226,40.879186859325749,71.37408005744031,60.957049486461251,78.666666666666671,51.856424325560127]],"locations":[["AND","ARG","ARM","AUS","BGD","BOL","BRA","CAN","CHL","CHN","COL","CYP","CZE","DEU","ECU","EGY","ETH","GBR","GRC","GTM","HKG","IDN","IND","IRN","IRQ","JOR","JPN","KAZ","KEN","KGZ","KOR","LBN","LBY","MAC","MAR","MDV","MEX","MMR","MNG","MYS","NGA","NIC","NIR","NLD","NZL","PAK","PER","PHL","PRI","ROU","RUS","SGP","SRB","SVK","THA","TJK","TUN","TUR","TWN","UKR","URY","USA","UZB","VEN","VNM","ZWE"]]}],"label":"Dominancia social"},{"method":"restyle","args":[{"z":[[53.290129611166499,56.077501706126938,62.979124894773285,48.566195422432635,53.981481481481481,53.944145026947574,58.446554847649416,46.600677229505166,56.570458346174803,51.569859207444935,52.415935672514621,55.010072227993753,52.246780098859197,52.543242450894162,55.00789009560939,72.115740740740748,56.298423115486287,52.851167232591742,56.601297759307457,51.467764060356657,50.684147883330255,58.561260642089174,55.82843465725778,61.092543077837192,31.439814814814817,64.600129737744425,52.81155015197568,54.847841472045296,51.447356808754741,57.484692865591178,52.298081213743863,53.666666666666664,64.845410628019323,50.228310502283108,54.199074074074076,52.368730617046303,53.9879021098251,59.171296296296291,47.695282016976122,51.057798087501062,66.444945675850718,47.625,51.251606194560324,52.459154455112014,42.472755870126953,54.159000947761612,53.98328529942517,53.127788743977149,46.629102412020558,51.358392213714133,62.05328449538726,50.747353267573814,58.498323055285084,55.400839168940408,55.202461364202556,61.972222222222229,67.867368615498279,56.606417262154963,49.025261620097346,60.336591545853345,49.456688701535221,39.139141358444128,44.684415466811558,45.130718954248366,42.875,59.821673525377228]],"locations":[["AND","ARG","ARM","AUS","BGD","BOL","BRA","CAN","CHL","CHN","COL","CYP","CZE","DEU","ECU","EGY","ETH","GBR","GRC","GTM","HKG","IDN","IND","IRN","IRQ","JOR","JPN","KAZ","KEN","KGZ","KOR","LBN","LBY","MAC","MAR","MDV","MEX","MMR","MNG","MYS","NGA","NIC","NIR","NLD","NZL","PAK","PER","PHL","PRI","ROU","RUS","SGP","SRB","SVK","THA","TJK","TUN","TUR","TWN","UKR","URY","USA","UZB","VEN","VNM","ZWE"]]}],"label":"Estatismo económico"},{"method":"restyle","args":[{"z":[[77.31435369632581,67.364372119381997,67.652476786382707,62.939979986816375,56.775039450478047,57.579129574678539,68.265789495812427,71.080546908893993,60.303015610284277,68.6549786590422,54.92690058479532,55.296458298409263,56.379010254483454,67.591068685538744,57.986401188155568,53.923215502970109,60.359410430839006,73.597918399165934,50.05797477141062,56.620106681131901,60.193884756370736,58.153222971342267,52.083847077832431,48.971330956625074,41.848987365291713,44.719678046072723,56.254767353165519,59.035593068953197,58.294722442855885,57.597524116917178,61.198125836680056,40.599537037037038,49.929198527329369,54.859752120026094,60.25694444444445,52.666720188396489,63.810993266148934,34.425925925925931,52.467520537044827,42.197681306592202,70.660954216097537,58.722222222222229,69.711171349967842,57.599460073884629,72.169633225458469,52.519083969465647,59.521809195562085,61.607602366889161,71.433165133076088,56.868089025512766,51.095596972511167,62.838011593844186,46.108681567865247,50.027783878747009,49.054161400917643,62.469907407407412,55.447916666666664,39.28754067875407,57.740527997333508,57.85536969394866,72.841386704239412,67.211685673574962,74.697380307136413,64.964985994397765,50.962962962962969,62.496570644718801]],"locations":[["AND","ARG","ARM","AUS","BGD","BOL","BRA","CAN","CHL","CHN","COL","CYP","CZE","DEU","ECU","EGY","ETH","GBR","GRC","GTM","HKG","IDN","IND","IRN","IRQ","JOR","JPN","KAZ","KEN","KGZ","KOR","LBN","LBY","MAC","MAR","MDV","MEX","MMR","MNG","MYS","NGA","NIC","NIR","NLD","NZL","PAK","PER","PHL","PRI","ROU","RUS","SGP","SRB","SVK","THA","TJK","TUN","TUR","TWN","UKR","URY","USA","UZB","VEN","VNM","ZWE"]]}],"label":"Apertura migratoria"},{"method":"restyle","args":[{"z":[[16.251660026560426,30.232706267297154,52.557497462489223,29.377803557908219,54.305903648008915,34.587962962962962,23.94805377825374,31.136029962807399,28.786946503720731,44.393432397743013,38.486842105263158,38.312061978152471,34.70759121729639,24.332457868242507,38.3125,38.38194444444445,41.133879781420767,24.948600598942676,44.014018056718527,50.433957146731764,28.505195031912727,39.834199656281093,48.820582015693248,51.628863686902385,50.916666666666664,48.164311443613194,36.933534743202415,34.535005224660402,31.552937990793396,50.302668697686819,31.117804551539489,50.840277777777779,41.081382385730215,54.229797979797979,40.034722222222229,55.453962143086308,38.593532570459082,79.1388888888889,41.737666098993564,29.461792333079465,39.482002080942507,45.493055555555557,19.73842123990444,23.736023334953817,29.533270261747084,50.802005012531332,35.304810821224741,43.296759125328592,37.984324164448388,34.265101807120821,36.218811149218105,28.248945511372167,43.491834774255523,37.127002548181373,49.556531590829024,48.027777777777779,47.90948275862069,56.563283208020053,28.623645116714069,44.172319553731583,30.36012658871072,28.272337387845266,59.586666666666673,36.344537815126053,66.972222222222229,31.787298946200778]],"locations":[["AND","ARG","ARM","AUS","BGD","BOL","BRA","CAN","CHL","CHN","COL","CYP","CZE","DEU","ECU","EGY","ETH","GBR","GRC","GTM","HKG","IDN","IND","IRN","IRQ","JOR","JPN","KAZ","KEN","KGZ","KOR","LBN","LBY","MAC","MAR","MDV","MEX","MMR","MNG","MYS","NGA","NIC","NIR","NLD","NZL","PAK","PER","PHL","PRI","ROU","RUS","SGP","SRB","SVK","THA","TJK","TUN","TUR","TWN","UKR","URY","USA","UZB","VEN","VNM","ZWE"]]}],"label":"Etnocentrismo"}],"direction":"down","x":0,"y":1.0800000000000001,"bgcolor":"#12161D","bordercolor":"#232A33","font":{"color":"#E8ECF1"}}],"paper_bgcolor":"#0B0E13","plot_bgcolor":"#0B0E13","font":{"family":"Inter, sans-serif","color":"#E8ECF1","size":12},"xaxis":{"gridcolor":"#232A33","zerolinecolor":"#232A33"},"yaxis":{"gridcolor":"#232A33","zerolinecolor":"#232A33"},"hoverlabel":{"bgcolor":"#12161D","bordercolor":"#232A33","font":{"family":"Inter, sans-serif","color":"#E8ECF1"}},"scene":{"zaxis":{"title":[]}},"hovermode":"closest","showlegend":false,"legend":{"yanchor":"top","y":0.5}},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"colorbar":{"title":"","ticklen":2,"tickfont":{"color":"#9AA4B2"},"len":0.5,"lenmode":"fraction","y":1,"yanchor":"top"},"colorscale":[["0","#1B3A44"],["1","#4FD8E0"]],"showscale":true,"z":[57.150564409030544,66.246157425756138,69.611172027224384,50.918888910552035,64.322916666666671,76.028007123198961,70.805401964535662,50.788949281290677,64.791065931819929,44.319219866090137,73.190789473684205,63.417127778488933,60.429212749954317,46.062841530054641,78.7951388888889,79.899916597164307,66.812330623306238,48.431142013489449,53.838316772446198,60.126351153958517,45.768347939150239,56.474790373689906,51.781240271881011,58.839226150767175,79.2986111111111,73.313244666112496,28.196600147819659,57.412486938349005,70.188256977356502,62.348418787128779,32.730923694779115,56.590277777777771,75.787346711259758,41.841805148256761,62.885416666666664,75.292749438562723,70.132041967723609,54.71875,49.779310313723904,54.617288651942118,76.95671446646837,79.21875,52.85450560424389,53.576892109500811,48.659728792179124,67.45405179615706,72.199492129571581,64.621542760573561,68.504140786749488,55.405783380974562,59.725074244699094,52.173393728714174,58.5269441755405,61.992690337327566,46.757518768310419,60.65625,60.270589872008905,61.620729256388174,37.162615455027144,61.530990957032813,62.158146589132649,52.258844582975954,54.346666666666664,75.966386554621849,69.677083333333329,77.078189300411523],"locations":["AND","ARG","ARM","AUS","BGD","BOL","BRA","CAN","CHL","CHN","COL","CYP","CZE","DEU","ECU","EGY","ETH","GBR","GRC","GTM","HKG","IDN","IND","IRN","IRQ","JOR","JPN","KAZ","KEN","KGZ","KOR","LBN","LBY","MAC","MAR","MDV","MEX","MMR","MNG","MYS","NGA","NIC","NIR","NLD","NZL","PAK","PER","PHL","PRI","ROU","RUS","SGP","SRB","SVK","THA","TJK","TUN","TUR","TWN","UKR","URY","USA","UZB","VEN","VNM","ZWE"],"zmin":20,"zmax":80,"marker":{"line":{"color":"#0B0E13","width":0.59999999999999998}},"type":"choropleth","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+    <template>Expand</template>
+    <span class="bslib-full-screen-enter badge rounded-pill">
+        <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" style="height:1em;width:1em;" aria-hidden="true" role="img"><path d="M20 5C20 4.4 19.6 4 19 4H13C12.4 4 12 3.6 12 3C12 2.4 12.4 2 13 2H21C21.6 2 22 2.4 22 3V11C22 11.6 21.6 12 21 12C20.4 12 20 11.6 20 11V5ZM4 19C4 19.6 4.4 20 5 20H11C11.6 20 12 20.4 12 21C12 21.6 11.6 22 11 22H3C2.4 22 2 21.6 2 21V13C2 12.4 2.4 12 3 12C3.6 12 4 12.4 4 13V19Z"></path></svg>
+    </span>
+</bslib-tooltip><script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
+</div><div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, 1fr); grid-auto-columns: minmax(0, 1fr);">
+<div class="card cell html-fill-item html-fill-container bslib-card" data-title="Ranking por constructo (usar el selector del mapa como referencia)" data-bslib-card-init="" data-require-bs-caller="card()" data-full-screen="false">
+<div class="card-header"><div class="card-title"><span style="display: inline">
+Ranking por constructo (usar el selector del mapa como referencia)
+</span></div></div>
+<div class="card-body html-fill-item html-fill-container">
+<div class="cell-output-display html-fill-item html-fill-container">
+<div class="plotly html-widget html-fill-item html-fill-container" id="htmlwidget-ca9f25807d72a84a0e88" style="width:100%;height:406px;"></div>
+<script type="application/json" data-for="htmlwidget-ca9f25807d72a84a0e88">{"x":{"visdat":{"7394384c1be6":["function () ","plotlyVisDat"]},"cur_data":"7394384c1be6","attrs":{"7394384c1be6":{"x":{},"y":{},"orientation":"h","marker":{"color":"#4FD8E0","opacity":0.75},"hovertemplate":"%{y}: %{x:.0f}<extra><\/extra>","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"title":"Índice 0–100","gridcolor":"#232A33","zerolinecolor":"#232A33"},"yaxis":{"domain":[0,1],"automargin":true,"title":"","tickfont":{"size":9},"gridcolor":"#232A33","zerolinecolor":"#232A33","type":"category","categoryorder":"array","categoryarray":["JPN","KOR","TWN","MAC","CHN","HKG","DEU","THA","GBR","NZL","MNG","CAN","AUS","IND","SGP","USA","NIR","NLD","GRC","UZB","MYS","MMR","ROU","IDN","LBN","AND","KAZ","SRB","IRN","RUS","GTM","TUN","CZE","TJK","UKR","TUR","SVK","URY","KGZ","MAR","CYP","BGD","PHL","CHL","ARG","ETH","PAK","PRI","ARM","VNM","MEX","KEN","BRA","PER","COL","JOR","MDV","LBY","VEN","BOL","NGA","ZWE","ECU","NIC","IRQ","EGY"]},"paper_bgcolor":"#0B0E13","plot_bgcolor":"#0B0E13","font":{"family":"Inter, sans-serif","color":"#E8ECF1","size":12},"hoverlabel":{"bgcolor":"#12161D","bordercolor":"#232A33","font":{"family":"Inter, sans-serif","color":"#E8ECF1"}},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[28.196600147819659,32.730923694779115,37.162615455027144,41.841805148256761,44.319219866090137,45.768347939150239,46.062841530054641,46.757518768310419,48.431142013489449,48.659728792179124,49.779310313723904,50.788949281290677,50.918888910552035,51.781240271881011,52.173393728714174,52.258844582975954,52.85450560424389,53.576892109500811,53.838316772446198,54.346666666666664,54.617288651942118,54.71875,55.405783380974562,56.474790373689906,56.590277777777771,57.150564409030544,57.412486938349005,58.5269441755405,58.839226150767175,59.725074244699094,60.126351153958517,60.270589872008905,60.429212749954317,60.65625,61.530990957032813,61.620729256388174,61.992690337327566,62.158146589132649,62.348418787128779,62.885416666666664,63.417127778488933,64.322916666666671,64.621542760573561,64.791065931819929,66.246157425756138,66.812330623306238,67.45405179615706,68.504140786749488,69.611172027224384,69.677083333333329,70.132041967723609,70.188256977356502,70.805401964535662,72.199492129571581,73.190789473684205,73.313244666112496,75.292749438562723,75.787346711259758,75.966386554621849,76.028007123198961,76.95671446646837,77.078189300411523,78.7951388888889,79.21875,79.2986111111111,79.899916597164307],"y":["JPN","KOR","TWN","MAC","CHN","HKG","DEU","THA","GBR","NZL","MNG","CAN","AUS","IND","SGP","USA","NIR","NLD","GRC","UZB","MYS","MMR","ROU","IDN","LBN","AND","KAZ","SRB","IRN","RUS","GTM","TUN","CZE","TJK","UKR","TUR","SVK","URY","KGZ","MAR","CYP","BGD","PHL","CHL","ARG","ETH","PAK","PRI","ARM","VNM","MEX","KEN","BRA","PER","COL","JOR","MDV","LBY","VEN","BOL","NGA","ZWE","ECU","NIC","IRQ","EGY"],"orientation":"h","marker":{"color":"#4FD8E0","opacity":0.75,"line":{"color":"rgba(31,119,180,1)"}},"hovertemplate":["%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>","%{y}: %{x:.0f}<extra><\/extra>"],"type":"bar","error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+    <template>Expand</template>
+    <span class="bslib-full-screen-enter badge rounded-pill">
+        <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" style="height:1em;width:1em;" aria-hidden="true" role="img"><path d="M20 5C20 4.4 19.6 4 19 4H13C12.4 4 12 3.6 12 3C12 2.4 12.4 2 13 2H21C21.6 2 22 2.4 22 3V11C22 11.6 21.6 12 21 12C20.4 12 20 11.6 20 11V5ZM4 19C4 19.6 4.4 20 5 20H11C11.6 20 12 20.4 12 21C12 21.6 11.6 22 11 22H3C2.4 22 2 21.6 2 21V13C2 12.4 2.4 12 3 12C3.6 12 4 12.4 4 13V19Z"></path></svg>
+    </span>
+</bslib-tooltip><script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
+</div>
+</div>
+</div>
+</div>
+<div id="correlaciones" class="dashboard-page tab-pane grid-skip html-fill-item html-fill-container" data-orientation="rows" aria-labelledby="tab-correlaciones">
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, 55fr) minmax(3em, 45fr); grid-auto-columns: minmax(0, 1fr);">
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr);
+grid-auto-rows: minmax(0, 1fr);">
+<div class="card cell html-fill-item html-fill-container bslib-card" data-title="Relaciones entre constructos, país por país" data-bslib-card-init="" data-require-bs-caller="card()" data-full-screen="false">
+<div class="card-header"><div class="card-title"><span style="display: inline">
+Relaciones entre constructos, país por país
+</span></div></div>
+<div class="card-body html-fill-item html-fill-container">
+<div class="cell-output-display html-fill-item html-fill-container">
+<div class="plotly html-widget html-fill-item html-fill-container" id="htmlwidget-f042b4ae41513da715f1" style="width:100%;height:406px;"></div>
+<script type="application/json" data-for="htmlwidget-f042b4ae41513da715f1">{"x":{"visdat":{"73943a5d1ed7":["function () ","plotlyVisDat"]},"cur_data":"73943a5d1ed7","attrs":{"73943a5d1ed7":{"x":[53.290129611166499,56.077501706126938,62.979124894773285,48.566195422432635,53.981481481481481,53.944145026947574,58.446554847649416,46.600677229505166,56.570458346174803,51.569859207444935,52.415935672514621,55.010072227993753,52.246780098859197,52.543242450894162,55.00789009560939,72.115740740740748,56.298423115486287,52.851167232591742,56.601297759307457,51.467764060356657,50.684147883330255,58.561260642089174,55.82843465725778,61.092543077837192,31.439814814814817,64.600129737744425,52.81155015197568,54.847841472045296,51.447356808754741,57.484692865591178,52.298081213743863,53.666666666666664,64.845410628019323,50.228310502283108,54.199074074074076,52.368730617046303,53.9879021098251,59.171296296296291,47.695282016976122,51.057798087501062,66.444945675850718,47.625,51.251606194560324,52.459154455112014,42.472755870126953,54.159000947761612,53.98328529942517,53.127788743977149,46.629102412020558,51.358392213714133,62.05328449538726,50.747353267573814,58.498323055285084,55.400839168940408,55.202461364202556,61.972222222222229,67.867368615498279,56.606417262154963,49.025261620097346,60.336591545853345,49.456688701535221,39.139141358444128,44.684415466811558,45.130718954248366,42.875,59.821673525377228],"y":[77.31435369632581,67.364372119381997,67.652476786382707,62.939979986816375,56.775039450478047,57.579129574678539,68.265789495812427,71.080546908893993,60.303015610284277,68.6549786590422,54.92690058479532,55.296458298409263,56.379010254483454,67.591068685538744,57.986401188155568,53.923215502970109,60.359410430839006,73.597918399165934,50.05797477141062,56.620106681131901,60.193884756370736,58.153222971342267,52.083847077832431,48.971330956625074,41.848987365291713,44.719678046072723,56.254767353165519,59.035593068953197,58.294722442855885,57.597524116917178,61.198125836680056,40.599537037037038,49.929198527329369,54.859752120026094,60.25694444444445,52.666720188396489,63.810993266148934,34.425925925925931,52.467520537044827,42.197681306592202,70.660954216097537,58.722222222222229,69.711171349967842,57.599460073884629,72.169633225458469,52.519083969465647,59.521809195562085,61.607602366889161,71.433165133076088,56.868089025512766,51.095596972511167,62.838011593844186,46.108681567865247,50.027783878747009,49.054161400917643,62.469907407407412,55.447916666666664,39.28754067875407,57.740527997333508,57.85536969394866,72.841386704239412,67.211685673574962,74.697380307136413,64.964985994397765,50.962962962962969,62.496570644718801],"text":["AND","ARG","ARM","AUS","BGD","BOL","BRA","CAN","CHL","CHN","COL","CYP","CZE","DEU","ECU","EGY","ETH","GBR","GRC","GTM","HKG","IDN","IND","IRN","IRQ","JOR","JPN","KAZ","KEN","KGZ","KOR","LBN","LBY","MAC","MAR","MDV","MEX","MMR","MNG","MYS","NGA","NIC","NIR","NLD","NZL","PAK","PER","PHL","PRI","ROU","RUS","SGP","SRB","SVK","THA","TJK","TUN","TUR","TWN","UKR","URY","USA","UZB","VEN","VNM","ZWE"],"mode":"markers","marker":{"color":"#4FD8E0","size":10,"opacity":0.75,"line":{"color":"#0B0E13","width":1}},"hovertemplate":"%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"title":"Estatismo económico","gridcolor":"#232A33","zerolinecolor":"#232A33"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Apertura migratoria","gridcolor":"#232A33","zerolinecolor":"#232A33"},"updatemenus":[{"buttons":[{"method":"update","args":[{"x":[[53.290129611166499,56.077501706126938,62.979124894773285,48.566195422432635,53.981481481481481,53.944145026947574,58.446554847649416,46.600677229505166,56.570458346174803,51.569859207444935,52.415935672514621,55.010072227993753,52.246780098859197,52.543242450894162,55.00789009560939,72.115740740740748,56.298423115486287,52.851167232591742,56.601297759307457,51.467764060356657,50.684147883330255,58.561260642089174,55.82843465725778,61.092543077837192,31.439814814814817,64.600129737744425,52.81155015197568,54.847841472045296,51.447356808754741,57.484692865591178,52.298081213743863,53.666666666666664,64.845410628019323,50.228310502283108,54.199074074074076,52.368730617046303,53.9879021098251,59.171296296296291,47.695282016976122,51.057798087501062,66.444945675850718,47.625,51.251606194560324,52.459154455112014,42.472755870126953,54.159000947761612,53.98328529942517,53.127788743977149,46.629102412020558,51.358392213714133,62.05328449538726,50.747353267573814,58.498323055285084,55.400839168940408,55.202461364202556,61.972222222222229,67.867368615498279,56.606417262154963,49.025261620097346,60.336591545853345,49.456688701535221,39.139141358444128,44.684415466811558,45.130718954248366,42.875,59.821673525377228]],"y":[[77.31435369632581,67.364372119381997,67.652476786382707,62.939979986816375,56.775039450478047,57.579129574678539,68.265789495812427,71.080546908893993,60.303015610284277,68.6549786590422,54.92690058479532,55.296458298409263,56.379010254483454,67.591068685538744,57.986401188155568,53.923215502970109,60.359410430839006,73.597918399165934,50.05797477141062,56.620106681131901,60.193884756370736,58.153222971342267,52.083847077832431,48.971330956625074,41.848987365291713,44.719678046072723,56.254767353165519,59.035593068953197,58.294722442855885,57.597524116917178,61.198125836680056,40.599537037037038,49.929198527329369,54.859752120026094,60.25694444444445,52.666720188396489,63.810993266148934,34.425925925925931,52.467520537044827,42.197681306592202,70.660954216097537,58.722222222222229,69.711171349967842,57.599460073884629,72.169633225458469,52.519083969465647,59.521809195562085,61.607602366889161,71.433165133076088,56.868089025512766,51.095596972511167,62.838011593844186,46.108681567865247,50.027783878747009,49.054161400917643,62.469907407407412,55.447916666666664,39.28754067875407,57.740527997333508,57.85536969394866,72.841386704239412,67.211685673574962,74.697380307136413,64.964985994397765,50.962962962962969,62.496570644718801]],"text":[["AND","ARG","ARM","AUS","BGD","BOL","BRA","CAN","CHL","CHN","COL","CYP","CZE","DEU","ECU","EGY","ETH","GBR","GRC","GTM","HKG","IDN","IND","IRN","IRQ","JOR","JPN","KAZ","KEN","KGZ","KOR","LBN","LBY","MAC","MAR","MDV","MEX","MMR","MNG","MYS","NGA","NIC","NIR","NLD","NZL","PAK","PER","PHL","PRI","ROU","RUS","SGP","SRB","SVK","THA","TJK","TUN","TUR","TWN","UKR","URY","USA","UZB","VEN","VNM","ZWE"]]},{"xaxis":{"title":"Estatismo económico","gridcolor":"#232A33"},"yaxis":{"title":"Apertura migratoria","gridcolor":"#232A33"}}],"label":"Estatismo económico × Apertura migratoria"},{"method":"update","args":[{"x":[[57.150564409030544,66.246157425756138,69.611172027224384,50.918888910552035,64.322916666666671,76.028007123198961,70.805401964535662,50.788949281290677,64.791065931819929,44.319219866090137,73.190789473684205,63.417127778488933,60.429212749954317,46.062841530054641,78.7951388888889,79.899916597164307,66.812330623306238,48.431142013489449,53.838316772446198,60.126351153958517,45.768347939150239,56.474790373689906,51.781240271881011,58.839226150767175,79.2986111111111,73.313244666112496,28.196600147819659,57.412486938349005,70.188256977356502,62.348418787128779,32.730923694779115,56.590277777777771,75.787346711259758,41.841805148256761,62.885416666666664,75.292749438562723,70.132041967723609,54.71875,49.779310313723904,54.617288651942118,76.95671446646837,79.21875,52.85450560424389,53.576892109500811,48.659728792179124,67.45405179615706,72.199492129571581,64.621542760573561,68.504140786749488,55.405783380974562,59.725074244699094,52.173393728714174,58.5269441755405,61.992690337327566,46.757518768310419,60.65625,60.270589872008905,61.620729256388174,37.162615455027144,61.530990957032813,62.158146589132649,52.258844582975954,54.346666666666664,75.966386554621849,69.677083333333329,77.078189300411523]],"y":[[77.31435369632581,67.364372119381997,67.652476786382707,62.939979986816375,56.775039450478047,57.579129574678539,68.265789495812427,71.080546908893993,60.303015610284277,68.6549786590422,54.92690058479532,55.296458298409263,56.379010254483454,67.591068685538744,57.986401188155568,53.923215502970109,60.359410430839006,73.597918399165934,50.05797477141062,56.620106681131901,60.193884756370736,58.153222971342267,52.083847077832431,48.971330956625074,41.848987365291713,44.719678046072723,56.254767353165519,59.035593068953197,58.294722442855885,57.597524116917178,61.198125836680056,40.599537037037038,49.929198527329369,54.859752120026094,60.25694444444445,52.666720188396489,63.810993266148934,34.425925925925931,52.467520537044827,42.197681306592202,70.660954216097537,58.722222222222229,69.711171349967842,57.599460073884629,72.169633225458469,52.519083969465647,59.521809195562085,61.607602366889161,71.433165133076088,56.868089025512766,51.095596972511167,62.838011593844186,46.108681567865247,50.027783878747009,49.054161400917643,62.469907407407412,55.447916666666664,39.28754067875407,57.740527997333508,57.85536969394866,72.841386704239412,67.211685673574962,74.697380307136413,64.964985994397765,50.962962962962969,62.496570644718801]],"text":[["AND","ARG","ARM","AUS","BGD","BOL","BRA","CAN","CHL","CHN","COL","CYP","CZE","DEU","ECU","EGY","ETH","GBR","GRC","GTM","HKG","IDN","IND","IRN","IRQ","JOR","JPN","KAZ","KEN","KGZ","KOR","LBN","LBY","MAC","MAR","MDV","MEX","MMR","MNG","MYS","NGA","NIC","NIR","NLD","NZL","PAK","PER","PHL","PRI","ROU","RUS","SGP","SRB","SVK","THA","TJK","TUN","TUR","TWN","UKR","URY","USA","UZB","VEN","VNM","ZWE"]]},{"xaxis":{"title":"Autoritarismo","gridcolor":"#232A33"},"yaxis":{"title":"Apertura migratoria","gridcolor":"#232A33"}}],"label":"Autoritarismo × Apertura migratoria"},{"method":"update","args":[{"x":[[57.150564409030544,66.246157425756138,69.611172027224384,50.918888910552035,64.322916666666671,76.028007123198961,70.805401964535662,50.788949281290677,64.791065931819929,44.319219866090137,73.190789473684205,63.417127778488933,60.429212749954317,46.062841530054641,78.7951388888889,79.899916597164307,66.812330623306238,48.431142013489449,53.838316772446198,60.126351153958517,45.768347939150239,56.474790373689906,51.781240271881011,58.839226150767175,79.2986111111111,73.313244666112496,28.196600147819659,57.412486938349005,70.188256977356502,62.348418787128779,32.730923694779115,56.590277777777771,75.787346711259758,41.841805148256761,62.885416666666664,75.292749438562723,70.132041967723609,54.71875,49.779310313723904,54.617288651942118,76.95671446646837,79.21875,52.85450560424389,53.576892109500811,48.659728792179124,67.45405179615706,72.199492129571581,64.621542760573561,68.504140786749488,55.405783380974562,59.725074244699094,52.173393728714174,58.5269441755405,61.992690337327566,46.757518768310419,60.65625,60.270589872008905,61.620729256388174,37.162615455027144,61.530990957032813,62.158146589132649,52.258844582975954,54.346666666666664,75.966386554621849,69.677083333333329,77.078189300411523]],"y":[[16.251660026560426,30.232706267297154,52.557497462489223,29.377803557908219,54.305903648008915,34.587962962962962,23.94805377825374,31.136029962807399,28.786946503720731,44.393432397743013,38.486842105263158,38.312061978152471,34.70759121729639,24.332457868242507,38.3125,38.38194444444445,41.133879781420767,24.948600598942676,44.014018056718527,50.433957146731764,28.505195031912727,39.834199656281093,48.820582015693248,51.628863686902385,50.916666666666664,48.164311443613194,36.933534743202415,34.535005224660402,31.552937990793396,50.302668697686819,31.117804551539489,50.840277777777779,41.081382385730215,54.229797979797979,40.034722222222229,55.453962143086308,38.593532570459082,79.1388888888889,41.737666098993564,29.461792333079465,39.482002080942507,45.493055555555557,19.73842123990444,23.736023334953817,29.533270261747084,50.802005012531332,35.304810821224741,43.296759125328592,37.984324164448388,34.265101807120821,36.218811149218105,28.248945511372167,43.491834774255523,37.127002548181373,49.556531590829024,48.027777777777779,47.90948275862069,56.563283208020053,28.623645116714069,44.172319553731583,30.36012658871072,28.272337387845266,59.586666666666673,36.344537815126053,66.972222222222229,31.787298946200778]],"text":[["AND","ARG","ARM","AUS","BGD","BOL","BRA","CAN","CHL","CHN","COL","CYP","CZE","DEU","ECU","EGY","ETH","GBR","GRC","GTM","HKG","IDN","IND","IRN","IRQ","JOR","JPN","KAZ","KEN","KGZ","KOR","LBN","LBY","MAC","MAR","MDV","MEX","MMR","MNG","MYS","NGA","NIC","NIR","NLD","NZL","PAK","PER","PHL","PRI","ROU","RUS","SGP","SRB","SVK","THA","TJK","TUN","TUR","TWN","UKR","URY","USA","UZB","VEN","VNM","ZWE"]]},{"xaxis":{"title":"Autoritarismo","gridcolor":"#232A33"},"yaxis":{"title":"Etnocentrismo","gridcolor":"#232A33"}}],"label":"Autoritarismo × Etnocentrismo"},{"method":"update","args":[{"x":[[42.491146525011068,52.444100265987309,80.178541367173139,45.727833949810773,29.013888888888886,59.7922445205852,51.20261866949604,38.195616079635407,38.873195046317846,48.680471198060623,58.432017543859651,43.554794902999276,44.14124506790818,40.482456140350877,61.310850984764031,52.426778242677827,52.364742193173569,41.377056563157751,30.574901045879209,67.593345990416779,48.669467659232893,60.467228781794681,66.972553688307755,57.751075508084853,53.81944444444445,66.315692250854354,41.610062893081761,68.866930171278,56.730007917656373,77.106674715644559,60.749665327978576,47.273148148148152,58.394024276377216,48.631476050830891,57.361111111111107,43.262752646775745,57.426698980048421,62.092592592592588,64.407935838635993,61.41575696031142,63.330375250066126,61.189814814814817,42.684755665877631,42.205060067541389,38.138862102217935,60.039722501958153,57.191038341017148,60.528722901918464,60.690984578884937,72.422359016599543,59.308671812268528,52.410890022697721,55.920479302832248,42.617248570560761,64.538447652002816,73.6111111111111,46.477639465191331,49.77638015373865,65.611439077143331,58.195026576722249,53.143997657841226,40.879186859325749,71.37408005744031,60.957049486461251,78.666666666666671,51.856424325560127]],"y":[[16.251660026560426,30.232706267297154,52.557497462489223,29.377803557908219,54.305903648008915,34.587962962962962,23.94805377825374,31.136029962807399,28.786946503720731,44.393432397743013,38.486842105263158,38.312061978152471,34.70759121729639,24.332457868242507,38.3125,38.38194444444445,41.133879781420767,24.948600598942676,44.014018056718527,50.433957146731764,28.505195031912727,39.834199656281093,48.820582015693248,51.628863686902385,50.916666666666664,48.164311443613194,36.933534743202415,34.535005224660402,31.552937990793396,50.302668697686819,31.117804551539489,50.840277777777779,41.081382385730215,54.229797979797979,40.034722222222229,55.453962143086308,38.593532570459082,79.1388888888889,41.737666098993564,29.461792333079465,39.482002080942507,45.493055555555557,19.73842123990444,23.736023334953817,29.533270261747084,50.802005012531332,35.304810821224741,43.296759125328592,37.984324164448388,34.265101807120821,36.218811149218105,28.248945511372167,43.491834774255523,37.127002548181373,49.556531590829024,48.027777777777779,47.90948275862069,56.563283208020053,28.623645116714069,44.172319553731583,30.36012658871072,28.272337387845266,59.586666666666673,36.344537815126053,66.972222222222229,31.787298946200778]],"text":[["AND","ARG","ARM","AUS","BGD","BOL","BRA","CAN","CHL","CHN","COL","CYP","CZE","DEU","ECU","EGY","ETH","GBR","GRC","GTM","HKG","IDN","IND","IRN","IRQ","JOR","JPN","KAZ","KEN","KGZ","KOR","LBN","LBY","MAC","MAR","MDV","MEX","MMR","MNG","MYS","NGA","NIC","NIR","NLD","NZL","PAK","PER","PHL","PRI","ROU","RUS","SGP","SRB","SVK","THA","TJK","TUN","TUR","TWN","UKR","URY","USA","UZB","VEN","VNM","ZWE"]]},{"xaxis":{"title":"Dominancia social","gridcolor":"#232A33"},"yaxis":{"title":"Etnocentrismo","gridcolor":"#232A33"}}],"label":"Dominancia social × Etnocentrismo"},{"method":"update","args":[{"x":[[53.290129611166499,56.077501706126938,62.979124894773285,48.566195422432635,53.981481481481481,53.944145026947574,58.446554847649416,46.600677229505166,56.570458346174803,51.569859207444935,52.415935672514621,55.010072227993753,52.246780098859197,52.543242450894162,55.00789009560939,72.115740740740748,56.298423115486287,52.851167232591742,56.601297759307457,51.467764060356657,50.684147883330255,58.561260642089174,55.82843465725778,61.092543077837192,31.439814814814817,64.600129737744425,52.81155015197568,54.847841472045296,51.447356808754741,57.484692865591178,52.298081213743863,53.666666666666664,64.845410628019323,50.228310502283108,54.199074074074076,52.368730617046303,53.9879021098251,59.171296296296291,47.695282016976122,51.057798087501062,66.444945675850718,47.625,51.251606194560324,52.459154455112014,42.472755870126953,54.159000947761612,53.98328529942517,53.127788743977149,46.629102412020558,51.358392213714133,62.05328449538726,50.747353267573814,58.498323055285084,55.400839168940408,55.202461364202556,61.972222222222229,67.867368615498279,56.606417262154963,49.025261620097346,60.336591545853345,49.456688701535221,39.139141358444128,44.684415466811558,45.130718954248366,42.875,59.821673525377228]],"y":[[57.150564409030544,66.246157425756138,69.611172027224384,50.918888910552035,64.322916666666671,76.028007123198961,70.805401964535662,50.788949281290677,64.791065931819929,44.319219866090137,73.190789473684205,63.417127778488933,60.429212749954317,46.062841530054641,78.7951388888889,79.899916597164307,66.812330623306238,48.431142013489449,53.838316772446198,60.126351153958517,45.768347939150239,56.474790373689906,51.781240271881011,58.839226150767175,79.2986111111111,73.313244666112496,28.196600147819659,57.412486938349005,70.188256977356502,62.348418787128779,32.730923694779115,56.590277777777771,75.787346711259758,41.841805148256761,62.885416666666664,75.292749438562723,70.132041967723609,54.71875,49.779310313723904,54.617288651942118,76.95671446646837,79.21875,52.85450560424389,53.576892109500811,48.659728792179124,67.45405179615706,72.199492129571581,64.621542760573561,68.504140786749488,55.405783380974562,59.725074244699094,52.173393728714174,58.5269441755405,61.992690337327566,46.757518768310419,60.65625,60.270589872008905,61.620729256388174,37.162615455027144,61.530990957032813,62.158146589132649,52.258844582975954,54.346666666666664,75.966386554621849,69.677083333333329,77.078189300411523]],"text":[["AND","ARG","ARM","AUS","BGD","BOL","BRA","CAN","CHL","CHN","COL","CYP","CZE","DEU","ECU","EGY","ETH","GBR","GRC","GTM","HKG","IDN","IND","IRN","IRQ","JOR","JPN","KAZ","KEN","KGZ","KOR","LBN","LBY","MAC","MAR","MDV","MEX","MMR","MNG","MYS","NGA","NIC","NIR","NLD","NZL","PAK","PER","PHL","PRI","ROU","RUS","SGP","SRB","SVK","THA","TJK","TUN","TUR","TWN","UKR","URY","USA","UZB","VEN","VNM","ZWE"]]},{"xaxis":{"title":"Estatismo económico","gridcolor":"#232A33"},"yaxis":{"title":"Autoritarismo","gridcolor":"#232A33"}}],"label":"Estatismo económico × Autoritarismo"}],"direction":"down","x":0,"y":1.1200000000000001,"bgcolor":"#12161D","bordercolor":"#232A33","font":{"color":"#E8ECF1"}}],"paper_bgcolor":"#0B0E13","plot_bgcolor":"#0B0E13","font":{"family":"Inter, sans-serif","color":"#E8ECF1","size":12},"hoverlabel":{"bgcolor":"#12161D","bordercolor":"#232A33","font":{"family":"Inter, sans-serif","color":"#E8ECF1"}},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[53.290129611166499,56.077501706126938,62.979124894773285,48.566195422432635,53.981481481481481,53.944145026947574,58.446554847649416,46.600677229505166,56.570458346174803,51.569859207444935,52.415935672514621,55.010072227993753,52.246780098859197,52.543242450894162,55.00789009560939,72.115740740740748,56.298423115486287,52.851167232591742,56.601297759307457,51.467764060356657,50.684147883330255,58.561260642089174,55.82843465725778,61.092543077837192,31.439814814814817,64.600129737744425,52.81155015197568,54.847841472045296,51.447356808754741,57.484692865591178,52.298081213743863,53.666666666666664,64.845410628019323,50.228310502283108,54.199074074074076,52.368730617046303,53.9879021098251,59.171296296296291,47.695282016976122,51.057798087501062,66.444945675850718,47.625,51.251606194560324,52.459154455112014,42.472755870126953,54.159000947761612,53.98328529942517,53.127788743977149,46.629102412020558,51.358392213714133,62.05328449538726,50.747353267573814,58.498323055285084,55.400839168940408,55.202461364202556,61.972222222222229,67.867368615498279,56.606417262154963,49.025261620097346,60.336591545853345,49.456688701535221,39.139141358444128,44.684415466811558,45.130718954248366,42.875,59.821673525377228],"y":[77.31435369632581,67.364372119381997,67.652476786382707,62.939979986816375,56.775039450478047,57.579129574678539,68.265789495812427,71.080546908893993,60.303015610284277,68.6549786590422,54.92690058479532,55.296458298409263,56.379010254483454,67.591068685538744,57.986401188155568,53.923215502970109,60.359410430839006,73.597918399165934,50.05797477141062,56.620106681131901,60.193884756370736,58.153222971342267,52.083847077832431,48.971330956625074,41.848987365291713,44.719678046072723,56.254767353165519,59.035593068953197,58.294722442855885,57.597524116917178,61.198125836680056,40.599537037037038,49.929198527329369,54.859752120026094,60.25694444444445,52.666720188396489,63.810993266148934,34.425925925925931,52.467520537044827,42.197681306592202,70.660954216097537,58.722222222222229,69.711171349967842,57.599460073884629,72.169633225458469,52.519083969465647,59.521809195562085,61.607602366889161,71.433165133076088,56.868089025512766,51.095596972511167,62.838011593844186,46.108681567865247,50.027783878747009,49.054161400917643,62.469907407407412,55.447916666666664,39.28754067875407,57.740527997333508,57.85536969394866,72.841386704239412,67.211685673574962,74.697380307136413,64.964985994397765,50.962962962962969,62.496570644718801],"text":["AND","ARG","ARM","AUS","BGD","BOL","BRA","CAN","CHL","CHN","COL","CYP","CZE","DEU","ECU","EGY","ETH","GBR","GRC","GTM","HKG","IDN","IND","IRN","IRQ","JOR","JPN","KAZ","KEN","KGZ","KOR","LBN","LBY","MAC","MAR","MDV","MEX","MMR","MNG","MYS","NGA","NIC","NIR","NLD","NZL","PAK","PER","PHL","PRI","ROU","RUS","SGP","SRB","SVK","THA","TJK","TUN","TUR","TWN","UKR","URY","USA","UZB","VEN","VNM","ZWE"],"mode":"markers","marker":{"color":"#4FD8E0","size":10,"opacity":0.75,"line":{"color":"#0B0E13","width":1}},"hovertemplate":["%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>","%{text}<br>%{x:.0f} · %{y:.0f}<extra><\/extra>"],"type":"scatter","error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+    <template>Expand</template>
+    <span class="bslib-full-screen-enter badge rounded-pill">
+        <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" style="height:1em;width:1em;" aria-hidden="true" role="img"><path d="M20 5C20 4.4 19.6 4 19 4H13C12.4 4 12 3.6 12 3C12 2.4 12.4 2 13 2H21C21.6 2 22 2.4 22 3V11C22 11.6 21.6 12 21 12C20.4 12 20 11.6 20 11V5ZM4 19C4 19.6 4.4 20 5 20H11C11.6 20 12 20.4 12 21C12 21.6 11.6 22 11 22H3C2.4 22 2 21.6 2 21V13C2 12.4 2.4 12 3 12C3.6 12 4 12.4 4 13V19Z"></path></svg>
+    </span>
+</bslib-tooltip><script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
+</div>
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr);
+grid-auto-rows: minmax(0, 1fr);">
+<div class="card cell html-fill-item html-fill-container bslib-card" data-title="Matriz de correlaciones a nivel individual (evita la falacia ecológica)" data-bslib-card-init="" data-require-bs-caller="card()" data-full-screen="false">
+<div class="card-header"><div class="card-title"><span style="display: inline">
+Matriz de correlaciones a nivel individual (evita la falacia ecológica)
+</span></div></div>
+<div class="card-body html-fill-item html-fill-container">
+<div class="cell-output-display html-fill-item html-fill-container">
+<div class="plotly html-widget html-fill-item html-fill-container" id="htmlwidget-547766fcf8256817e0ba" style="width:100%;height:406px;"></div>
+<script type="application/json" data-for="htmlwidget-547766fcf8256817e0ba">{"x":{"visdat":{"7394283826":["function () ","plotlyVisDat"]},"cur_data":"7394283826","attrs":{"7394283826":{"x":{},"y":{},"z":{},"colorscale":[["0","#FF8A4C"],["0.5","#1B222C"],["1","#4FD8E0"]],"zmin":-1,"zmax":1,"hovertemplate":"%{y} × %{x}: r = %{z:.2f}<extra><\/extra>","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"heatmap"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"title":"","gridcolor":"#232A33","zerolinecolor":"#232A33","type":"category","categoryorder":"array","categoryarray":["Apertura migratoria","Autoritarismo","Dominancia social","Estatismo económico","Etnocentrismo"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"","gridcolor":"#232A33","zerolinecolor":"#232A33","type":"category","categoryorder":"array","categoryarray":["Apertura migratoria","Autoritarismo","Dominancia social","Estatismo económico","Etnocentrismo"]},"paper_bgcolor":"#0B0E13","plot_bgcolor":"#0B0E13","font":{"family":"Inter, sans-serif","color":"#E8ECF1","size":12},"hoverlabel":{"bgcolor":"#12161D","bordercolor":"#232A33","font":{"family":"Inter, sans-serif","color":"#E8ECF1"}},"scene":{"zaxis":{"title":"r"}},"hovermode":"closest","showlegend":false,"legend":{"yanchor":"top","y":0.5}},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"colorbar":{"title":"r","ticklen":2,"len":0.5,"lenmode":"fraction","y":1,"yanchor":"top"},"colorscale":[["0","#FF8A4C"],["0.5","#1B222C"],["1","#4FD8E0"]],"showscale":true,"x":["Autoritarismo","Autoritarismo","Autoritarismo","Autoritarismo","Autoritarismo","Dominancia social","Dominancia social","Dominancia social","Dominancia social","Dominancia social","Estatismo económico","Estatismo económico","Estatismo económico","Estatismo económico","Estatismo económico","Apertura migratoria","Apertura migratoria","Apertura migratoria","Apertura migratoria","Apertura migratoria","Etnocentrismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Etnocentrismo"],"y":["Autoritarismo","Dominancia social","Estatismo económico","Apertura migratoria","Etnocentrismo","Autoritarismo","Dominancia social","Estatismo económico","Apertura migratoria","Etnocentrismo","Autoritarismo","Dominancia social","Estatismo económico","Apertura migratoria","Etnocentrismo","Autoritarismo","Dominancia social","Estatismo económico","Apertura migratoria","Etnocentrismo","Autoritarismo","Dominancia social","Estatismo económico","Apertura migratoria","Etnocentrismo"],"z":[1,0.095974676105943707,0.039190318621132994,-0.079807260632024549,0.077483070108663399,0.095974676105943707,1,-0.061594388162475505,-0.061053666417750715,0.1115369928575697,0.039190318621132994,-0.061594388162475505,1,-0.041544064137962057,0.030031002500839905,-0.079807260632024549,-0.061053666417750715,-0.041544064137962057,1,-0.3906980904661731,0.077483070108663399,0.1115369928575697,0.030031002500839905,-0.3906980904661731,1],"zmin":-1,"zmax":1,"hovertemplate":"%{y} × %{x}: r = %{z:.2f}<extra><\/extra>","type":"heatmap","xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+    <template>Expand</template>
+    <span class="bslib-full-screen-enter badge rounded-pill">
+        <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" style="height:1em;width:1em;" aria-hidden="true" role="img"><path d="M20 5C20 4.4 19.6 4 19 4H13C12.4 4 12 3.6 12 3C12 2.4 12.4 2 13 2H21C21.6 2 22 2.4 22 3V11C22 11.6 21.6 12 21 12C20.4 12 20 11.6 20 11V5ZM4 19C4 19.6 4.4 20 5 20H11C11.6 20 12 20.4 12 21C12 21.6 11.6 22 11 22H3C2.4 22 2 21.6 2 21V13C2 12.4 2.4 12 3 12C3.6 12 4 12.4 4 13V19Z"></path></svg>
+    </span>
+</bslib-tooltip><script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
+</div>
+</div>
+</div>
+<div id="matriz-de-países" class="dashboard-page tab-pane grid-skip html-fill-item html-fill-container" data-orientation="rows" aria-labelledby="tab-matriz-de-países">
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, 1fr); grid-auto-columns: minmax(0, 1fr);">
+<div class="card cell html-fill-item html-fill-container bslib-card" data-title="Todos los países, todos los constructos (ola más reciente)" data-bslib-card-init="" data-require-bs-caller="card()" data-full-screen="false">
+<div class="card-header"><div class="card-title"><span style="display: inline">
+Todos los países, todos los constructos (ola más reciente)
+</span></div></div>
+<div class="card-body html-fill-item html-fill-container">
+<div class="cell-output-display html-fill-item html-fill-container">
+<div class="plotly html-widget html-fill-item html-fill-container" id="htmlwidget-b30d8f3daf3f2c1d0a31" style="width:100%;height:406px;"></div>
+<script type="application/json" data-for="htmlwidget-b30d8f3daf3f2c1d0a31">{"x":{"visdat":{"7394757c9ca":["function () ","plotlyVisDat"]},"cur_data":"7394757c9ca","attrs":{"7394757c9ca":{"x":{},"y":{},"z":{},"colorscale":[["0","#1B3A44"],["1","#4FD8E0"]],"zmin":20,"zmax":80,"hovertemplate":"%{y} · %{x}: %{z:.0f}<extra><\/extra>","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"heatmap"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"title":"","gridcolor":"#232A33","zerolinecolor":"#232A33","type":"category","categoryorder":"array","categoryarray":["Apertura migratoria","Autoritarismo","Dominancia social","Estatismo económico","Etnocentrismo"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"","tickfont":{"size":9},"gridcolor":"#232A33","zerolinecolor":"#232A33","type":"category","categoryorder":"array","categoryarray":["AND","ARG","ARM","AUS","BGD","BOL","BRA","CAN","CHL","CHN","COL","CYP","CZE","DEU","ECU","EGY","ETH","GBR","GRC","GTM","HKG","IDN","IND","IRN","IRQ","JOR","JPN","KAZ","KEN","KGZ","KOR","LBN","LBY","MAC","MAR","MDV","MEX","MMR","MNG","MYS","NGA","NIC","NIR","NLD","NZL","PAK","PER","PHL","PRI","ROU","RUS","SGP","SRB","SVK","THA","TJK","TUN","TUR","TWN","UKR","URY","USA","UZB","VEN","VNM","ZWE"]},"paper_bgcolor":"#0B0E13","plot_bgcolor":"#0B0E13","font":{"family":"Inter, sans-serif","color":"#E8ECF1","size":12},"hoverlabel":{"bgcolor":"#12161D","bordercolor":"#232A33","font":{"family":"Inter, sans-serif","color":"#E8ECF1"}},"scene":{"zaxis":{"title":"valor"}},"hovermode":"closest","showlegend":false,"legend":{"yanchor":"top","y":0.5}},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"colorbar":{"title":"valor","ticklen":2,"len":0.5,"lenmode":"fraction","y":1,"yanchor":"top"},"colorscale":[["0","#1B3A44"],["1","#4FD8E0"]],"showscale":true,"x":["Dominancia social","Autoritarismo","Autoritarismo","Autoritarismo","Etnocentrismo","Autoritarismo","Dominancia social","Apertura migratoria","Dominancia social","Autoritarismo","Autoritarismo","Autoritarismo","Autoritarismo","Autoritarismo","Autoritarismo","Apertura migratoria","Dominancia social","Apertura migratoria","Autoritarismo","Autoritarismo","Apertura migratoria","Dominancia social","Autoritarismo","Apertura migratoria","Estatismo económico","Apertura migratoria","Dominancia social","Apertura migratoria","Autoritarismo","Apertura migratoria","Autoritarismo","Autoritarismo","Apertura migratoria","Autoritarismo","Autoritarismo","Dominancia social","Apertura migratoria","Autoritarismo","Apertura migratoria","Estatismo económico","Apertura migratoria","Dominancia social","Apertura migratoria","Autoritarismo","Apertura migratoria","Apertura migratoria","Dominancia social","Etnocentrismo","Autoritarismo","Estatismo económico","Dominancia social","Autoritarismo","Dominancia social","Apertura migratoria","Estatismo económico","Autoritarismo","Autoritarismo","Estatismo económico","Dominancia social","Dominancia social","Autoritarismo","Apertura migratoria","Autoritarismo","Dominancia social","Estatismo económico","Apertura migratoria","Autoritarismo","Apertura migratoria","Apertura migratoria","Apertura migratoria","Autoritarismo","Autoritarismo","Dominancia social","Estatismo económico","Autoritarismo","Estatismo económico","Autoritarismo","Apertura migratoria","Autoritarismo","Dominancia social","Dominancia social","Apertura migratoria","Dominancia social","Estatismo económico","Dominancia social","Dominancia social","Dominancia social","Autoritarismo","Dominancia social","Dominancia social","Autoritarismo","Apertura migratoria","Estatismo económico","Apertura migratoria","Autoritarismo","Apertura migratoria","Apertura migratoria","Autoritarismo","Dominancia social","Estatismo económico","Dominancia social","Autoritarismo","Etnocentrismo","Apertura migratoria","Dominancia social","Estatismo económico","Apertura migratoria","Autoritarismo","Apertura migratoria","Estatismo económico","Autoritarismo","Estatismo económico","Estatismo económico","Dominancia social","Dominancia social","Apertura migratoria","Dominancia social","Apertura migratoria","Apertura migratoria","Apertura migratoria","Dominancia social","Apertura migratoria","Apertura migratoria","Apertura migratoria","Apertura migratoria","Estatismo económico","Dominancia social","Autoritarismo","Dominancia social","Dominancia social","Autoritarismo","Apertura migratoria","Apertura migratoria","Dominancia social","Apertura migratoria","Estatismo económico","Estatismo económico","Autoritarismo","Estatismo económico","Etnocentrismo","Autoritarismo","Apertura migratoria","Estatismo económico","Apertura migratoria","Estatismo económico","Dominancia social","Estatismo económico","Etnocentrismo","Apertura migratoria","Autoritarismo","Estatismo económico","Apertura migratoria","Estatismo económico","Estatismo económico","Estatismo económico","Apertura migratoria","Apertura migratoria","Estatismo económico","Autoritarismo","Autoritarismo","Autoritarismo","Etnocentrismo","Etnocentrismo","Estatismo económico","Estatismo económico","Estatismo económico","Estatismo económico","Estatismo económico","Estatismo económico","Apertura migratoria","Autoritarismo","Dominancia social","Estatismo económico","Autoritarismo","Estatismo económico","Dominancia social","Estatismo económico","Autoritarismo","Estatismo económico","Estatismo económico","Apertura migratoria","Etnocentrismo","Estatismo económico","Apertura migratoria","Apertura migratoria","Estatismo económico","Dominancia social","Dominancia social","Estatismo económico","Dominancia social","Estatismo económico","Dominancia social","Estatismo económico","Autoritarismo","Estatismo económico","Autoritarismo","Apertura migratoria","Dominancia social","Autoritarismo","Etnocentrismo","Estatismo económico","Estatismo económico","Estatismo económico","Estatismo económico","Estatismo económico","Dominancia social","Apertura migratoria","Estatismo económico","Apertura migratoria","Autoritarismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Autoritarismo","Estatismo económico","Estatismo económico","Etnocentrismo","Etnocentrismo","Estatismo económico","Apertura migratoria","Apertura migratoria","Apertura migratoria","Autoritarismo","Dominancia social","Etnocentrismo","Estatismo económico","Apertura migratoria","Estatismo económico","Apertura migratoria","Etnocentrismo","Dominancia social","Dominancia social","Autoritarismo","Dominancia social","Estatismo económico","Autoritarismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Estatismo económico","Estatismo económico","Dominancia social","Autoritarismo","Estatismo económico","Estatismo económico","Dominancia social","Apertura migratoria","Autoritarismo","Autoritarismo","Dominancia social","Etnocentrismo","Estatismo económico","Apertura migratoria","Estatismo económico","Etnocentrismo","Autoritarismo","Etnocentrismo","Dominancia social","Etnocentrismo","Dominancia social","Etnocentrismo","Etnocentrismo","Dominancia social","Estatismo económico","Dominancia social","Dominancia social","Dominancia social","Estatismo económico","Dominancia social","Apertura migratoria","Apertura migratoria","Autoritarismo","Etnocentrismo","Dominancia social","Dominancia social","Etnocentrismo","Etnocentrismo","Dominancia social","Apertura migratoria","Dominancia social","Etnocentrismo","Etnocentrismo","Etnocentrismo","Apertura migratoria","Estatismo económico","Dominancia social","Etnocentrismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Dominancia social","Dominancia social","Etnocentrismo","Autoritarismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Apertura migratoria","Etnocentrismo","Autoritarismo","Etnocentrismo","Etnocentrismo","Estatismo económico","Etnocentrismo","Etnocentrismo","Dominancia social","Etnocentrismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Dominancia social","Etnocentrismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Autoritarismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Etnocentrismo","Etnocentrismo"],"y":["ARM","EGY","IRQ","NIC","MMR","ECU","VNM","AND","KGZ","ZWE","NGA","BOL","VEN","LBY","MDV","UZB","TJK","GBR","JOR","COL","URY","ROU","PER","NZL","EGY","PRI","UZB","CAN","BRA","NGA","KEN","MEX","NIR","VNM","ARM","KAZ","CHN","PRI","BRA","TUN","ARM","GTM","DEU","PAK","ARG","USA","IND","VNM","ETH","NGA","JOR","ARG","TWN","VEN","LBY","CHL","PHL","JOR","THA","MNG","BGD","MEX","CYP","NGA","ARM","AUS","MAR","SGP","ZWE","TJK","KGZ","URY","MMR","RUS","SVK","TJK","TUR","PHL","UKR","MYS","ECU","KOR","NIC","IRN","VEN","KOR","PRI","TJK","PHL","IDN","CZE","ETH","UKR","CHL","TUN","MAR","HKG","GTM","PAK","ZWE","BOL","RUS","UZB","PER","RUS","MMR","KAZ","IRN","NIC","IDN","SRB","SRB","BRA","COL","LBY","KEN","UKR","IDN","ECU","UKR","IRN","TWN","NLD","KGZ","BOL","KGZ","MEX","KAZ","MAR","PER","AND","ROU","BGD","KEN","GTM","TUR","GRC","LBN","CHL","TUR","IDN","CZE","ETH","JPN","ARG","SRB","IND","MDV","TUN","ROU","SVK","CYP","THA","CYP","ECU","COL","MAC","KAZ","MMR","MYS","UZB","BGD","MAC","MAR","PAK","MEX","PER","BGD","BOL","EGY","GRC","IRQ","LBN","NLD","AND","URY","PHL","NIR","GBR","JPN","MDV","ARM","DEU","PAK","MNG","NLD","ARG","EGY","COL","SGP","MDV","ETH","KOR","USA","CZE","SGP","IND","ZWE","IND","IRN","CHN","GTM","KEN","ROU","NIR","BRA","RUS","MYS","VNM","AUS","IRQ","LBN","PAK","CAN","SGP","HKG","GTM","KGZ","MAC","GRC","SVK","LBY","MNG","TUR","THA","URY","THA","TWN","IRN","IND","CHN","HKG","NZL","MAC","AUS","GBR","JOR","TJK","TUN","MNG","NIC","LBN","THA","PRI","CAN","TUN","SRB","DEU","HKG","AUS","NIC","VEN","JOR","UZB","CHN","CHN","UKR","CZE","GRC","CYP","SRB","PHL","MDV","VNM","NIR","SVK","AND","NZL","NLD","MYS","IRQ","MAC","MNG","JPN","GBR","ETH","LBY","USA","LBN","DEU","MAR","IDN","NGA","TUR","USA","CHL","MEX","COL","EGY","ECU","CYP","CAN","NZL","PRI","TWN","SVK","JPN","VEN","RUS","PER","CZE","BOL","KAZ","MMR","ROU","KOR","ZWE","KEN","IRQ","CAN","KOR","GRC","URY","ARG","NZL","MYS","AUS","BGD","CHL","TWN","HKG","USA","SGP","JPN","GBR","DEU","BRA","NLD","NIR","AND"],"z":[80.178541367173139,79.899916597164307,79.2986111111111,79.21875,79.1388888888889,78.7951388888889,78.666666666666671,77.31435369632581,77.106674715644559,77.078189300411523,76.95671446646837,76.028007123198961,75.966386554621849,75.787346711259758,75.292749438562723,74.697380307136413,73.6111111111111,73.597918399165934,73.313244666112496,73.190789473684205,72.841386704239412,72.422359016599543,72.199492129571581,72.169633225458469,72.115740740740748,71.433165133076088,71.37408005744031,71.080546908893993,70.805401964535662,70.660954216097537,70.188256977356502,70.132041967723609,69.711171349967842,69.677083333333329,69.611172027224384,68.866930171278,68.6549786590422,68.504140786749488,68.265789495812427,67.867368615498279,67.652476786382707,67.593345990416779,67.591068685538744,67.45405179615706,67.364372119381997,67.211685673574962,66.972553688307755,66.972222222222229,66.812330623306238,66.444945675850718,66.315692250854354,66.246157425756138,65.611439077143331,64.964985994397765,64.845410628019323,64.791065931819929,64.621542760573561,64.600129737744425,64.538447652002816,64.407935838635993,64.322916666666671,63.810993266148934,63.417127778488933,63.330375250066126,62.979124894773285,62.939979986816375,62.885416666666664,62.838011593844186,62.496570644718801,62.469907407407412,62.348418787128779,62.158146589132649,62.092592592592588,62.05328449538726,61.992690337327566,61.972222222222229,61.620729256388174,61.607602366889161,61.530990957032813,61.41575696031142,61.310850984764031,61.198125836680056,61.189814814814817,61.092543077837192,60.957049486461251,60.749665327978576,60.690984578884937,60.65625,60.528722901918464,60.467228781794681,60.429212749954317,60.359410430839006,60.336591545853345,60.303015610284277,60.270589872008905,60.25694444444445,60.193884756370736,60.126351153958517,60.039722501958153,59.821673525377228,59.7922445205852,59.725074244699094,59.586666666666673,59.521809195562085,59.308671812268528,59.171296296296291,59.035593068953197,58.839226150767175,58.722222222222229,58.561260642089174,58.5269441755405,58.498323055285084,58.446554847649416,58.432017543859651,58.394024276377216,58.294722442855885,58.195026576722249,58.153222971342267,57.986401188155568,57.85536969394866,57.751075508084853,57.740527997333508,57.599460073884629,57.597524116917178,57.579129574678539,57.484692865591178,57.426698980048421,57.412486938349005,57.361111111111107,57.191038341017148,57.150564409030544,56.868089025512766,56.775039450478047,56.730007917656373,56.620106681131901,56.606417262154963,56.601297759307457,56.590277777777771,56.570458346174803,56.563283208020053,56.474790373689906,56.379010254483454,56.298423115486287,56.254767353165519,56.077501706126938,55.920479302832248,55.82843465725778,55.453962143086308,55.447916666666664,55.405783380974562,55.400839168940408,55.296458298409263,55.202461364202556,55.010072227993753,55.00789009560939,54.92690058479532,54.859752120026094,54.847841472045296,54.71875,54.617288651942118,54.346666666666664,54.305903648008915,54.229797979797979,54.199074074074076,54.159000947761612,53.9879021098251,53.98328529942517,53.981481481481481,53.944145026947574,53.923215502970109,53.838316772446198,53.81944444444445,53.666666666666664,53.576892109500811,53.290129611166499,53.143997657841226,53.127788743977149,52.85450560424389,52.851167232591742,52.81155015197568,52.666720188396489,52.557497462489223,52.543242450894162,52.519083969465647,52.467520537044827,52.459154455112014,52.444100265987309,52.426778242677827,52.415935672514621,52.410890022697721,52.368730617046303,52.364742193173569,52.298081213743863,52.258844582975954,52.246780098859197,52.173393728714174,52.083847077832431,51.856424325560127,51.781240271881011,51.628863686902385,51.569859207444935,51.467764060356657,51.447356808754741,51.358392213714133,51.251606194560324,51.20261866949604,51.095596972511167,51.057798087501062,50.962962962962969,50.918888910552035,50.916666666666664,50.840277777777779,50.802005012531332,50.788949281290677,50.747353267573814,50.684147883330255,50.433957146731764,50.302668697686819,50.228310502283108,50.05797477141062,50.027783878747009,49.929198527329369,49.779310313723904,49.77638015373865,49.556531590829024,49.456688701535221,49.054161400917643,49.025261620097346,48.971330956625074,48.820582015693248,48.680471198060623,48.669467659232893,48.659728792179124,48.631476050830891,48.566195422432635,48.431142013489449,48.164311443613194,48.027777777777779,47.90948275862069,47.695282016976122,47.625,47.273148148148152,46.757518768310419,46.629102412020558,46.600677229505166,46.477639465191331,46.108681567865247,46.062841530054641,45.768347939150239,45.727833949810773,45.493055555555557,45.130718954248366,44.719678046072723,44.684415466811558,44.393432397743013,44.319219866090137,44.172319553731583,44.14124506790818,44.014018056718527,43.554794902999276,43.491834774255523,43.296759125328592,43.262752646775745,42.875,42.684755665877631,42.617248570560761,42.491146525011068,42.472755870126953,42.205060067541389,42.197681306592202,41.848987365291713,41.841805148256761,41.737666098993564,41.610062893081761,41.377056563157751,41.133879781420767,41.081382385730215,40.879186859325749,40.599537037037038,40.482456140350877,40.034722222222229,39.834199656281093,39.482002080942507,39.28754067875407,39.139141358444128,38.873195046317846,38.593532570459082,38.486842105263158,38.38194444444445,38.3125,38.312061978152471,38.195616079635407,38.138862102217935,37.984324164448388,37.162615455027144,37.127002548181373,36.933534743202415,36.344537815126053,36.218811149218105,35.304810821224741,34.70759121729639,34.587962962962962,34.535005224660402,34.425925925925931,34.265101807120821,32.730923694779115,31.787298946200778,31.552937990793396,31.439814814814817,31.136029962807399,31.117804551539489,30.574901045879209,30.36012658871072,30.232706267297154,29.533270261747084,29.461792333079465,29.377803557908219,29.013888888888886,28.786946503720731,28.623645116714069,28.505195031912727,28.272337387845266,28.248945511372167,28.196600147819659,24.948600598942676,24.332457868242507,23.94805377825374,23.736023334953817,19.73842123990444,16.251660026560426],"zmin":20,"zmax":80,"hovertemplate":"%{y} · %{x}: %{z:.0f}<extra><\/extra>","type":"heatmap","xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+    <template>Expand</template>
+    <span class="bslib-full-screen-enter badge rounded-pill">
+        <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" style="height:1em;width:1em;" aria-hidden="true" role="img"><path d="M20 5C20 4.4 19.6 4 19 4H13C12.4 4 12 3.6 12 3C12 2.4 12.4 2 13 2H21C21.6 2 22 2.4 22 3V11C22 11.6 21.6 12 21 12C20.4 12 20 11.6 20 11V5ZM4 19C4 19.6 4.4 20 5 20H11C11.6 20 12 20.4 12 21C12 21.6 11.6 22 11 22H3C2.4 22 2 21.6 2 21V13C2 12.4 2.4 12 3 12C3.6 12 4 12.4 4 13V19Z"></path></svg>
+    </span>
+</bslib-tooltip><script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
+</div>
+</div>
+<div id="datos-y-método" class="dashboard-page tab-pane grid-skip html-fill-item html-fill-container" data-orientation="rows" aria-labelledby="tab-datos-y-método">
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, 55fr) minmax(3em, 45fr); grid-auto-columns: minmax(0, 1fr);">
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr);
+grid-auto-rows: minmax(0, 1fr);">
+<div class="card cell html-fill-item html-fill-container bslib-card" data-title="Tabla de índices por país y ola" data-bslib-card-init="" data-require-bs-caller="card()" data-full-screen="false">
+<div class="card-header"><div class="card-title"><span style="display: inline">
+Tabla de índices por país y ola
+</span></div></div>
+<div class="card-body html-fill-item html-fill-container">
+<div class="cell-output-display html-fill-item html-fill-container">
+<div class="datatables html-widget html-fill-item html-fill-container" id="htmlwidget-d30aee301c5c9f09e59c" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-d30aee301c5c9f09e59c">{"x":{"filter":"none","vertical":false,"data":[["AND","ARG","ARM","AUS","BGD","BOL","BRA","CAN","CHL","CHN","COL","CYP","CZE","DEU","ECU","EGY","ETH","GBR","GRC","GTM","HKG","IDN","IND","IRN","IRQ","JOR","JPN","KAZ","KEN","KGZ","KOR","LBN","LBY","MAC","MAR","MDV","MEX","MMR","MNG","MYS","NGA","NIC","NIR","NLD","NZL","PAK","PER","PHL","PRI","ROU","RUS","SGP","SRB","SVK","THA","TJK","TUN","TUR","TWN","UKR","URY","USA","UZB","VEN","VNM","ZWE"],[7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7],[1004,1003,1223,1813,1200,2067,1762,4018,1000,3036,1520,1000,1200,1528,1200,1200,1230,2609,1200,1229,2075,3200,1692,1499,1200,1203,1353,1276,1266,1200,1245,1200,1196,1023,1200,1039,1741,1200,1638,1313,1237,1200,447,2145,1057,1995,1400,1200,1127,1257,1810,2012,1046,1200,1500,1200,1208,2415,1223,1289,1000,2596,1250,1190,1200,1215],[57.2,66.2,69.59999999999999,50.9,64.3,76,70.8,50.8,64.8,44.3,73.2,63.4,60.4,46.1,78.8,79.90000000000001,66.8,48.4,53.8,60.1,45.8,56.5,51.8,58.8,79.3,73.3,28.2,57.4,70.2,62.3,32.7,56.6,75.8,41.8,62.9,75.3,70.09999999999999,54.7,49.8,54.6,77,79.2,52.9,53.6,48.7,67.5,72.2,64.59999999999999,68.5,55.4,59.7,52.2,58.5,62,46.8,60.7,60.3,61.6,37.2,61.5,62.2,52.3,54.3,76,69.7,77.09999999999999],[42.5,52.4,80.2,45.7,29,59.8,51.2,38.2,38.9,48.7,58.4,43.6,44.1,40.5,61.3,52.4,52.4,41.4,30.6,67.59999999999999,48.7,60.5,67,57.8,53.8,66.3,41.6,68.90000000000001,56.7,77.09999999999999,60.7,47.3,58.4,48.6,57.4,43.3,57.4,62.1,64.40000000000001,61.4,63.3,61.2,42.7,42.2,38.1,60,57.2,60.5,60.7,72.40000000000001,59.3,52.4,55.9,42.6,64.5,73.59999999999999,46.5,49.8,65.59999999999999,58.2,53.1,40.9,71.40000000000001,61,78.7,51.9],[53.3,56.1,63,48.6,54,53.9,58.4,46.6,56.6,51.6,52.4,55,52.2,52.5,55,72.09999999999999,56.3,52.9,56.6,51.5,50.7,58.6,55.8,61.1,31.4,64.59999999999999,52.8,54.8,51.4,57.5,52.3,53.7,64.8,50.2,54.2,52.4,54,59.2,47.7,51.1,66.40000000000001,47.6,51.3,52.5,42.5,54.2,54,53.1,46.6,51.4,62.1,50.7,58.5,55.4,55.2,62,67.90000000000001,56.6,49,60.3,49.5,39.1,44.7,45.1,42.9,59.8],[77.3,67.40000000000001,67.7,62.9,56.8,57.6,68.3,71.09999999999999,60.3,68.7,54.9,55.3,56.4,67.59999999999999,58,53.9,60.4,73.59999999999999,50.1,56.6,60.2,58.2,52.1,49,41.8,44.7,56.3,59,58.3,57.6,61.2,40.6,49.9,54.9,60.3,52.7,63.8,34.4,52.5,42.2,70.7,58.7,69.7,57.6,72.2,52.5,59.5,61.6,71.40000000000001,56.9,51.1,62.8,46.1,50,49.1,62.5,55.4,39.3,57.7,57.9,72.8,67.2,74.7,65,51,62.5],[16.3,30.2,52.6,29.4,54.3,34.6,23.9,31.1,28.8,44.4,38.5,38.3,34.7,24.3,38.3,38.4,41.1,24.9,44,50.4,28.5,39.8,48.8,51.6,50.9,48.2,36.9,34.5,31.6,50.3,31.1,50.8,41.1,54.2,40,55.5,38.6,79.09999999999999,41.7,29.5,39.5,45.5,19.7,23.7,29.5,50.8,35.3,43.3,38,34.3,36.2,28.2,43.5,37.1,49.6,48,47.9,56.6,28.6,44.2,30.4,28.3,59.6,36.3,67,31.8]],"container":"<table class=\"compact stripe\">\n  <thead>\n    <tr>\n      <th>pais<\/th>\n      <th>ola<\/th>\n      <th>n<\/th>\n      <th>Autoritarismo<\/th>\n      <th>Dominancia social<\/th>\n      <th>Estatismo económico<\/th>\n      <th>Apertura migratoria<\/th>\n      <th>Etnocentrismo<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"bPaginate":false,"dom":"ftip","language":{"info":"Showing _TOTAL_ entries"},"pageLength":12,"columnDefs":[{"className":"dt-right","targets":[1,2,3,4,5,6,7]},{"name":"pais","targets":0},{"name":"ola","targets":1},{"name":"n","targets":2},{"name":"Autoritarismo","targets":3},{"name":"Dominancia social","targets":4},{"name":"Estatismo económico","targets":5},{"name":"Apertura migratoria","targets":6},{"name":"Etnocentrismo","targets":7}],"order":[],"autoWidth":false,"orderClasses":false,"lengthMenu":[10,12,25,50,100]}},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+    <template>Expand</template>
+    <span class="bslib-full-screen-enter badge rounded-pill">
+        <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" style="height:1em;width:1em;" aria-hidden="true" role="img"><path d="M20 5C20 4.4 19.6 4 19 4H13C12.4 4 12 3.6 12 3C12 2.4 12.4 2 13 2H21C21.6 2 22 2.4 22 3V11C22 11.6 21.6 12 21 12C20.4 12 20 11.6 20 11V5ZM4 19C4 19.6 4.4 20 5 20H11C11.6 20 12 20.4 12 21C12 21.6 11.6 22 11 22H3C2.4 22 2 21.6 2 21V13C2 12.4 2.4 12 3 12C3.6 12 4 12.4 4 13V19Z"></path></svg>
+    </span>
+</bslib-tooltip><script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
+</div>
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr) minmax(3em, 1fr);
+grid-auto-rows: minmax(0, 1fr);">
+<div class="card cell html-fill-item html-fill-container bslib-card" data-title="Fiabilidad de los índices compuestos" data-bslib-card-init="" data-require-bs-caller="card()" data-full-screen="false">
+<div class="card-header"><div class="card-title"><span style="display: inline">
+Fiabilidad de los índices compuestos
+</span></div></div>
+<div class="card-body html-fill-item html-fill-container">
+<div class="cell-output-display html-fill-item html-fill-container">
+<div class="datatables html-widget html-fill-item html-fill-container" id="htmlwidget-23be6cf5ec84b16790d3" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-23be6cf5ec84b16790d3">{"x":{"filter":"none","vertical":false,"data":[["Autoritarismo","Dominancia social","Estatismo económico","Apertura migratoria","Etnocentrismo"],[4,2,2,3,3],["alfa","r_interitem","r_interitem","alfa","alfa"],[0.37,0.07000000000000001,-0.01,0.38,0.49]],"container":"<table class=\"compact\">\n  <thead>\n    <tr>\n      <th>Constructo<\/th>\n      <th>N ítems<\/th>\n      <th>Indicador<\/th>\n      <th>Valor<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"bPaginate":false,"dom":"t","language":{"info":"Showing _TOTAL_ entries"},"columnDefs":[{"className":"dt-right","targets":[1,3]},{"name":"Constructo","targets":0},{"name":"N ítems","targets":1},{"name":"Indicador","targets":2},{"name":"Valor","targets":3}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+    <template>Expand</template>
+    <span class="bslib-full-screen-enter badge rounded-pill">
+        <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" style="height:1em;width:1em;" aria-hidden="true" role="img"><path d="M20 5C20 4.4 19.6 4 19 4H13C12.4 4 12 3.6 12 3C12 2.4 12.4 2 13 2H21C21.6 2 22 2.4 22 3V11C22 11.6 21.6 12 21 12C20.4 12 20 11.6 20 11V5ZM4 19C4 19.6 4.4 20 5 20H11C11.6 20 12 20.4 12 21C12 21.6 11.6 22 11 22H3C2.4 22 2 21.6 2 21V13C2 12.4 2.4 12 3 12C3.6 12 4 12.4 4 13V19Z"></path></svg>
+    </span>
+</bslib-tooltip><script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div><div class="card html-fill-item html-fill-container bslib-card" data-title="Nota metodológica" data-bslib-card-init="" data-require-bs-caller="card()" data-full-screen="false">
+<div class="card-header"><div class="card-title"><span style="display: inline">
+Nota metodológica
+</span></div></div>
+<div class="card-body html-fill-item html-fill-container">
+<p>Los índices se construyen como media de ítems reescalados a 0–100, con inversión donde corresponde para que valores altos indiquen siempre más del constructo, y agregación por país mediante media ponderada con el ponderador muestral oficial de la WVS. El mapeo ítem–constructo completo, su justificación teórica y los códigos de variable verificados contra el codebook están documentados en el repositorio. Las correlaciones entre constructos se calculan a nivel individual y no sobre medias nacionales, para no incurrir en falacia ecológica.</p>
+</div>
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+    <template>Expand</template>
+    <span class="bslib-full-screen-enter badge rounded-pill">
+        <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" style="height:1em;width:1em;" aria-hidden="true" role="img"><path d="M20 5C20 4.4 19.6 4 19 4H13C12.4 4 12 3.6 12 3C12 2.4 12.4 2 13 2H21C21.6 2 22 2.4 22 3V11C22 11.6 21.6 12 21 12C20.4 12 20 11.6 20 11V5ZM4 19C4 19.6 4.4 20 5 20H11C11.6 20 12 20.4 12 21C12 21.6 11.6 22 11 22H3C2.4 22 2 21.6 2 21V13C2 12.4 2.4 12 3 12C3.6 12 4 12.4 4 13V19Z"></path></svg>
+    </span>
+</bslib-tooltip><script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div><div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden html-fill-item html-fill-container">
+
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /container fluid -->
+
+<script type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (_event) {
+  if (window.bslib.Card) {
+    window.bslib.Card.initializeAllCards();
+  }
+}); 
+</script>
+  
+
+
+
+</body></html>

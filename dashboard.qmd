@@ -1,0 +1,276 @@
+---
+title: "Atlas de psicología política"
+subtitle: "World Values Survey · constructos ideológicos comparados a escala global"
+lang: es
+format:
+  dashboard:
+    theme: [darkly, theme-atlas.scss]
+    orientation: rows
+    nav-buttons:
+      - icon: github
+        href: https://github.com/felipeobregon26
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r configuracion}
+library(tidyverse)
+library(plotly)
+library(DT)
+
+# Insumos generados por scripts/01_preparar_datos.R
+insumos <- readRDS("outputs/insumos_dashboard.rds")
+indices <- insumos$indices_pais
+correl  <- insumos$correlaciones
+fiab    <- insumos$fiabilidad
+
+etiquetas <- c(
+  aut = "Autoritarismo",
+  sdo = "Dominancia social",
+  est = "Estatismo económico",
+  mig = "Apertura migratoria",
+  etn = "Etnocentrismo"
+)
+
+# Paleta validada en el prototipo de Fase 1
+col_fondo  <- "#0B0E13"
+col_panel  <- "#12161D"
+col_linea  <- "#232A33"
+col_texto  <- "#E8ECF1"
+col_medio  <- "#9AA4B2"
+col_cian   <- "#4FD8E0"
+col_cobre  <- "#FF8A4C"
+esc_secuencial <- list(c(0, "#1B3A44"), c(1, "#4FD8E0"))
+
+tema_plotly <- function(p) {
+  p |> layout(
+    paper_bgcolor = col_fondo,
+    plot_bgcolor  = col_fondo,
+    font = list(family = "Inter, sans-serif", color = col_texto, size = 12),
+    xaxis = list(gridcolor = col_linea, zerolinecolor = col_linea),
+    yaxis = list(gridcolor = col_linea, zerolinecolor = col_linea),
+    hoverlabel = list(bgcolor = col_panel, bordercolor = col_linea,
+                      font = list(family = "Inter, sans-serif", color = col_texto))
+  )
+}
+
+ola_reciente <- max(indices$ola)
+```
+
+# Panorama
+
+## Row {height=18%}
+
+```{r tarjetas}
+#| content: valuebox
+#| title: "Países en la muestra"
+list(icon = "globe2", color = "#12161D", value = n_distinct(indices$pais))
+```
+
+```{r}
+#| content: valuebox
+#| title: "Constructos medidos"
+list(icon = "diagram-3", color = "#12161D", value = length(etiquetas))
+```
+
+```{r}
+#| content: valuebox
+#| title: "Olas integradas"
+list(icon = "clock-history", color = "#12161D", value = n_distinct(indices$ola))
+```
+
+```{r}
+#| content: valuebox
+#| title: "Índice común"
+list(icon = "rulers", color = "#12161D", value = "0–100")
+```
+
+## Row {height=82%}
+
+### Column {width=65%}
+
+```{r mapamundi}
+#| title: "Mapa mundial por constructo (ola más reciente)"
+datos_mapa <- indices |>
+  filter(ola == ola_reciente) |>
+  mutate(nombre_constructo = etiquetas[constructo])
+
+construir_traza <- function(cons) {
+  d <- filter(datos_mapa, constructo == cons)
+  list(z = d$valor, locations = d$pais, text = d$nombre_constructo)
+}
+
+trazas <- map(names(etiquetas), construir_traza)
+
+botones <- imap(names(etiquetas), \(cons, i) {
+  list(method = "restyle",
+       args = list(list(z = list(trazas[[i]]$z),
+                        locations = list(trazas[[i]]$locations))),
+       label = etiquetas[[cons]])
+})
+
+plot_ly(
+  type = "choropleth",
+  z = trazas[[1]]$z,
+  locations = trazas[[1]]$locations,
+  colorscale = esc_secuencial,
+  zmin = 20, zmax = 80,
+  marker = list(line = list(color = col_fondo, width = 0.6)),
+  colorbar = list(title = "", tickfont = list(color = col_medio))
+) |>
+  layout(
+    geo = list(
+      projection = list(type = "natural earth"),
+      bgcolor = col_fondo, showframe = FALSE,
+      showcountries = TRUE, countrycolor = col_linea,
+      landcolor = "#141922", showland = TRUE,
+      coastlinecolor = col_linea
+    ),
+    updatemenus = list(list(
+      buttons = botones, direction = "down",
+      x = 0, y = 1.08, bgcolor = col_panel,
+      bordercolor = col_linea, font = list(color = col_texto)
+    ))
+  ) |>
+  tema_plotly()
+```
+
+### Column {width=35%}
+
+```{r ranking}
+#| title: "Ranking por constructo (usar el selector del mapa como referencia)"
+indices |>
+  filter(ola == ola_reciente, constructo == "aut") |>
+  arrange(valor) |>
+  mutate(pais = factor(pais, levels = pais)) |>
+  plot_ly(x = ~valor, y = ~pais, type = "bar", orientation = "h",
+          marker = list(color = col_cian, opacity = 0.75),
+          hovertemplate = "%{y}: %{x:.0f}<extra></extra>") |>
+  layout(xaxis = list(title = "Índice 0–100"),
+         yaxis = list(title = "", tickfont = list(size = 9))) |>
+  tema_plotly()
+```
+
+# Correlaciones
+
+## Row {height=55%}
+
+```{r dispersion}
+#| title: "Relaciones entre constructos, país por país"
+pares <- list(
+  c("est", "mig"), c("aut", "mig"), c("aut", "etn"),
+  c("sdo", "etn"), c("est", "aut")
+)
+
+ancho <- indices |>
+  filter(ola == ola_reciente) |>
+  pivot_wider(names_from = constructo, values_from = valor)
+
+trazas_scatter <- map(pares, \(p) {
+  list(x = ancho[[p[1]]], y = ancho[[p[2]]], texto = ancho$pais,
+       nombre = paste(etiquetas[p[1]], "×", etiquetas[p[2]]),
+       etq_x = etiquetas[[p[1]]], etq_y = etiquetas[[p[2]]])
+})
+
+botones_sc <- imap(trazas_scatter, \(t, i) {
+  list(method = "update",
+       args = list(list(x = list(t$x), y = list(t$y), text = list(t$texto)),
+                   list(xaxis = list(title = t$etq_x, gridcolor = col_linea),
+                        yaxis = list(title = t$etq_y, gridcolor = col_linea))),
+       label = t$nombre)
+})
+
+plot_ly(x = trazas_scatter[[1]]$x, y = trazas_scatter[[1]]$y,
+        text = trazas_scatter[[1]]$texto,
+        type = "scatter", mode = "markers",
+        marker = list(color = col_cian, size = 10, opacity = 0.75,
+                      line = list(color = col_fondo, width = 1)),
+        hovertemplate = "%{text}<br>%{x:.0f} · %{y:.0f}<extra></extra>") |>
+  layout(
+    xaxis = list(title = trazas_scatter[[1]]$etq_x),
+    yaxis = list(title = trazas_scatter[[1]]$etq_y),
+    updatemenus = list(list(
+      buttons = botones_sc, direction = "down",
+      x = 0, y = 1.12, bgcolor = col_panel,
+      bordercolor = col_linea, font = list(color = col_texto)
+    ))
+  ) |>
+  tema_plotly()
+```
+
+## Row {height=45%}
+
+```{r matriz}
+#| title: "Matriz de correlaciones a nivel individual (evita la falacia ecológica)"
+m <- correl |>
+  filter(ola == ola_reciente) |>
+  mutate(cx = etiquetas[constructo_x], cy = etiquetas[constructo_y])
+
+plot_ly(data = m, x = ~cx, y = ~cy, z = ~r,
+        type = "heatmap",
+        colorscale = list(c(0, col_cobre), c(0.5, "#1B222C"), c(1, col_cian)),
+        zmin = -1, zmax = 1,
+        hovertemplate = "%{y} × %{x}: r = %{z:.2f}<extra></extra>") |>
+  layout(xaxis = list(title = ""), yaxis = list(title = "")) |>
+  tema_plotly()
+```
+
+# Matriz de países
+
+```{r heatmap-paises}
+#| title: "Todos los países, todos los constructos (ola más reciente)"
+h <- indices |>
+  filter(ola == ola_reciente) |>
+  mutate(nombre = etiquetas[constructo]) |>
+  arrange(desc(valor))
+
+plot_ly(data = h, x = ~nombre, y = ~pais, z = ~valor,
+        type = "heatmap", colorscale = esc_secuencial,
+        zmin = 20, zmax = 80,
+        hovertemplate = "%{y} · %{x}: %{z:.0f}<extra></extra>") |>
+  layout(xaxis = list(title = ""),
+         yaxis = list(title = "", tickfont = list(size = 9))) |>
+  tema_plotly()
+```
+
+# Datos y método
+
+## Row {height=55%}
+
+```{r tabla}
+#| title: "Tabla de índices por país y ola"
+indices |>
+  mutate(constructo = etiquetas[constructo],
+         valor = round(valor, 1)) |>
+  pivot_wider(names_from = constructo, values_from = valor) |>
+  arrange(pais, ola) |>
+  datatable(
+    rownames = FALSE,
+    options = list(pageLength = 12, dom = "ftip"),
+    class = "compact stripe"
+  )
+```
+
+## Row {height=45%}
+
+```{r fiabilidad}
+#| title: "Fiabilidad de los índices compuestos"
+fiab |>
+  mutate(constructo = etiquetas[constructo],
+         valor = round(valor, 2)) |>
+  rename(`Constructo` = constructo, `N ítems` = n_items,
+         `Indicador` = indicador, `Valor` = valor) |>
+  datatable(rownames = FALSE, options = list(dom = "t"), class = "compact")
+```
+
+::: {.card title="Nota metodológica"}
+Los índices se construyen como media de ítems reescalados a 0–100, con inversión
+donde corresponde para que valores altos indiquen siempre más del constructo, y
+agregación por país mediante media ponderada con el ponderador muestral oficial
+de la WVS. El mapeo ítem–constructo completo, su justificación teórica y los
+códigos de variable verificados contra el codebook están documentados en el
+repositorio. Las correlaciones entre constructos se calculan a nivel individual
+y no sobre medias nacionales, para no incurrir en falacia ecológica.
+:::
