@@ -14,6 +14,8 @@ data/raw/                     datos crudos WVS (no versionados)
 outputs/                      insumos generados para el dashboard
 prototipo/                    prototipo HTML de la Fase 1
 ```
+## Dashboard
+Dashboard interactivo disponible en https://felipeobregon26.github.io/wvs-ideology-atlas/
 
 ## Reproducir
 

@@ -5,6 +5,7 @@ lang: es
 format:
   dashboard:
     theme: [darkly, theme-atlas.scss]
+    embed-resources: true
     orientation: rows
     nav-buttons:
       - icon: github
