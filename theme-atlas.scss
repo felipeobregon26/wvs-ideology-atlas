@@ -1,0 +1,70 @@
+/*-- scss:defaults --*/
+
+// Sistema de diseno validado en el prototipo de Fase 1:
+// fondo casi negro azulado, doble acento cian (datos) y cobre
+// (escala divergente), tipografia sans y mono.
+
+$body-bg: #0B0E13;
+$body-color: #E8ECF1;
+$card-bg: #12161D;
+$card-border-color: #232A33;
+$primary: #4FD8E0;
+$secondary: #9AA4B2;
+$font-family-sans-serif: "Inter", -apple-system, "Segoe UI", sans-serif;
+$font-family-monospace: "JetBrains Mono", "SF Mono", Consolas, monospace;
+$headings-font-family: "Space Grotesk", "Inter", sans-serif;
+$headings-font-weight: 600;
+
+/*-- scss:rules --*/
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+.navbar {
+  background-color: #0B0E13 !important;
+  border-bottom: 1px solid #232A33;
+  .navbar-brand { font-family: "Space Grotesk", sans-serif; letter-spacing: -0.01em; }
+}
+
+.card {
+  border-radius: 12px;
+  border: 1px solid #232A33;
+  .card-header {
+    background-color: transparent;
+    border-bottom: 1px solid #232A33;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #9AA4B2;
+  }
+}
+
+.valuebox {
+  border-radius: 12px;
+  .value-box-value {
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+  }
+  .value-box-title {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #9AA4B2;
+  }
+}
+
+// Tablas DT en oscuro
+table.dataTable {
+  background: transparent;
+  color: #E8ECF1;
+  tbody tr { background: transparent !important; }
+  tbody tr:hover { background: #171C25 !important; }
+}
+.dataTables_wrapper .dataTables_filter input,
+.dataTables_wrapper .dataTables_info,
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+  color: #9AA4B2 !important;
+  background: transparent;
+  border-color: #232A33 !important;
+}
